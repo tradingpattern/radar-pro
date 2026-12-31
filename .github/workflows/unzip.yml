@@ -1,5 +1,5 @@
 name: unzip
-on: [push, workflow_dispatch]
+on: [workflow_dispatch]
 permissions: {contents: write}
 jobs:
   u:
@@ -14,7 +14,7 @@ jobs:
           d=$(find __x -mindepth 1 -maxdepth 1 -not -name __MACOSX)
           if [ $(echo "$d" | wc -l) = 1 ] && [ -d "$d" ]; then s="$d"; else s=__x; fi
           cp -a "$s"/. . && rm -rf __x .github CNAME
-          gh release delete pacote --yes --cleanup-tag || true
           git config user.name bot
           git config user.email bot@users.noreply.github.com
-          git add -A && git commit -m Publica && git push
+          git add -A && git commit -m Publica && git push origin HEAD:main
+          gh release delete pacote --yes --cleanup-tag || true
