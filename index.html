@@ -484,6 +484,33 @@ footer.site-footer .footer-contact a:hover{text-decoration:underline}
 footer.site-footer .footer-note{max-width:780px;margin:0;color:#7a8aa0;font-size:.78rem;line-height:1.55;text-wrap:balance}
 @media(max-width:640px){footer.site-footer{padding:28px 0 96px}footer.site-footer .footer-inner{gap:12px}footer.site-footer nav.footer-links{gap:7px}footer.site-footer .footer-links a{padding:8px 11px;font-size:.84rem}}
 </style>
+
+<style id="centralizacao-mobile-3112">
+/* Correção 31/12: página centralizada no mobile + VSL acima da imagem BTC 5m.
+   Causa do desalinhamento: .vsl-hero com width:100vw/margens negativas estourava
+   o .wrap (que tem padding) e decorativos .hero:after vazavam na horizontal,
+   gerando rolagem lateral e conteúdo fora do centro. */
+html,body{overflow-x:clip;max-width:100%}
+.hero{overflow:hidden}
+.wrap{width:100%;margin-left:auto;margin-right:auto}
+.hero .wrap{display:flex;flex-direction:column;align-items:center;text-align:center}
+.hero .wrap>*{max-width:100%}
+.vsl-hero,.dts-hero{width:100%;max-width:1060px;margin-left:auto;margin-right:auto;align-self:center}
+.dts-hero{margin-top:40px}
+.vsl-hero{margin-top:44px}
+img,video{max-width:100%}
+@media(max-width:640px){
+  .wrap{padding-left:20px;padding-right:20px}
+  /* sem full-bleed 100vw: vídeo e imagem dentro do wrap, centrados */
+  .vsl-hero{width:100%;max-width:100%;margin:36px auto 0}
+  .dts-hero{width:100%;max-width:100%;margin:32px auto 0}
+  .vsl-frame{border-radius:18px;border-left:1px solid var(--line);border-right:1px solid var(--line)}
+  .vsl-hero figcaption,.dts-hero figcaption{padding:0 4px;text-align:center}
+  .hero h1,.hero p,.hero .micro,.hero-price,.trust-row{margin-left:auto;margin-right:auto;text-align:center;justify-content:center}
+  header .wrap{justify-content:center}
+  .badge{display:block;text-align:center;line-height:1.5;border-radius:22px;padding:12px 18px}
+}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#oferta">Pular para a oferta</a>
@@ -497,7 +524,6 @@ footer.site-footer .footer-note{max-width:780px;margin:0;color:#7a8aa0;font-size
 <a class="btn" data-cta="hero" data-visual-test="hero-cta-v2" href="https://pay.abacash.com/checkout/trading-smc-pro">Quero acesso ao indicador</a><div class="hero-price"><b>R$ 197</b><span>pagamento único no Pix · acesso vitalício · sem mensalidade</span></div>
 <div class="micro">Acesso vitalício · Pagamento único no Pix · Download imediato após a compra · Garantia de 7 dias</div>
 <div class="trust-row" aria-label="Selos de confiança"><span><b>Pix</b> pagamento único</span><span><b>7 dias</b> de garantia</span><span><b>Download</b> imediato</span><span><b>Suporte</b> por e-mail</span></div>
-<figure class="dts-hero"><img src="img/btc-5m.jpg" alt="Gráfico real do indicador DTS TRADING SMC PRO no BTC 5m com zonas de oferta e demanda, estrutura BOS CHoCH, FVG e sinais de entrada stop loss e take profit" width="1600" height="900" fetchpriority="high"><figcaption>Gráfico real do indicador: zonas, estrutura e leitura no BTC 5m.</figcaption></figure>
 <figure class="vsl-hero"><div class="vsl-frame">
 <video id="vslVideo" autoplay muted playsinline preload="metadata" poster="video/poster.jpg" width="1920" height="1080">
 <source src="video/vsl.mp4" type="video/mp4">
@@ -505,15 +531,16 @@ footer.site-footer .footer-note{max-width:780px;margin:0;color:#7a8aa0;font-size
 <button class="vsl-sound" id="vslSound" aria-label="Assistir à apresentação com som">
 <span class="play">▶</span>
 <span class="label">Assista à apresentação completa</span>
-<span class="sub">🔊 Toque para ativar o som · 2 minutos</span>
+<span class="sub">🔊 Toque para ativar o som · 4 minutos</span>
 </button></div>
-<figcaption>Módulos, sinais automáticos com entrada/SL/TP, configurações e provas — tudo em 2 minutos.</figcaption>
+<figcaption>Módulos, sinais automáticos com entrada/SL/TP, configurações e provas — tudo em 4 minutos.</figcaption>
 </figure>
 <script>
 (function(){var v=document.getElementById('vslVideo'),b=document.getElementById('vslSound');
 b.addEventListener('click',function(){v.muted=false;v.controls=true;v.currentTime=0;v.play();b.style.display='none';});
 v.addEventListener('ended',function(){b.style.display='flex';});})();
 </script>
+<figure class="dts-hero"><img src="img/btc-5m.jpg" alt="Gráfico real do indicador DTS TRADING SMC PRO no BTC 5m com zonas de oferta e demanda, estrutura BOS CHoCH, FVG e sinais de entrada stop loss e take profit" width="1600" height="900" loading="eager" decoding="async"><figcaption>Gráfico real do indicador: zonas, estrutura e leitura no BTC 5m.</figcaption></figure>
 </div></div>
 
 <section><div class="wrap">
