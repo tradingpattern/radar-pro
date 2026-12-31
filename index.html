@@ -1,0 +1,790 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#04070f">
+<link rel="preconnect" href="https://connect.facebook.net" crossorigin>
+<link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+<link rel="dns-prefetch" href="https://pay.abacash.com">
+<link rel="preload" as="image" href="video/poster.jpg" fetchpriority="high">
+<title>TRADING SMC PRO: leitura Smart Money completa no TradingView, sem desenhar tudo manualmente</title>
+<meta name="description" content="Conheça o TRADING SMC PRO, ferramenta Smart Money para TradingView que mapeia zonas, blocos institucionais, estrutura, FVG, PDH/PDL e esticamento em qualquer ativo e timeframe. Pagamento único no Pix e 7 dias para testar.">
+<meta name="keywords" content="melhor indicador smart money concepts tradingview, como identificar order block e fvg no gráfico, indicador de oferta e demanda com delta, leitura de estrutura bos choch para day trade, ferramenta smc para bitcoin ouro forex e ações, indicador com entrada stop e alvo no tradingview, como mapear liquidez pdh pdl, z score para evitar comprar topo">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="author" content="TRADING SMC PRO">
+<meta name="geo.region" content="BR">
+<meta name="geo.placename" content="Brasil">
+<meta name="language" content="pt-BR">
+<link rel="canonical" href="https://pro.radardotrader.blog/">
+<link rel="alternate" hreflang="pt-BR" href="https://pro.radardotrader.blog/">
+<link rel="alternate" hreflang="x-default" href="https://pro.radardotrader.blog/">
+<meta property="og:type" content="product">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="TRADING SMC PRO">
+<meta property="og:title" content="TRADING SMC PRO — mapa Smart Money completo na sua tela">
+<meta property="og:description" content="Regiões de reação com força medida, BOS/CHoCH, FVG, PDH/PDL, MA Z-Score num gráfico só. Todos os ativos e mercados, todos os timeframes.">
+<meta property="og:url" content="https://pro.radardotrader.blog/">
+<meta property="og:image" content="https://pro.radardotrader.blog/img/carrossel/10_BTC_5m.jpg">
+<meta property="product:price:amount" content="197.00">
+<meta property="product:price:currency" content="BRL">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="TRADING SMC PRO — ferramenta Smart Money para TradingView">
+<meta name="twitter:description" content="Oferta e demanda com delta, BOS/CHoCH, FVG, PDH/PDL, MA Z-Score e confluência SMC para todos os ativos e mercados, em todos os timeframes.">
+<meta name="twitter:image" content="https://pro.radardotrader.blog/img/carrossel/10_BTC_5m.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Product","name":"TRADING SMC PRO — ferramenta Smart Money para TradingView","description":"Indicador Smart Money Concepts para TradingView com zonas de oferta e demanda com delta, estrutura BOS/CHoCH, FVG, PDH/PDL, MA Z-Score e padrão W-X-Y para todos os ativos e mercados, em todos os timeframes.","image":"https://pro.radardotrader.blog/img/carrossel/10_BTC_5m.jpg","brand":{"@type":"Brand","name":"TRADING SMC PRO"},"offers":{"@type":"Offer","url":"https://pro.radardotrader.blog/","priceCurrency":"BRL","price":"197.00","availability":"https://schema.org/InStock","areaServed":"BR","shippingDetails":{"@type":"OfferShippingDetails","shippingRate":{"@type":"MonetaryAmount","value":"0","currency":"BRL"},"shippingDestination":{"@type":"DefinedRegion","addressCountry":"BR"},"deliveryTime":{"@type":"ShippingDeliveryTime","handlingTime":{"@type":"QuantitativeValue","minValue":0,"maxValue":0,"unitCode":"DAY"},"transitTime":{"@type":"QuantitativeValue","minValue":0,"maxValue":0,"unitCode":"DAY"}}},"hasMerchantReturnPolicy":{"@type":"MerchantReturnPolicy","applicableCountry":"BR","returnPolicyCategory":"https://schema.org/MerchantReturnFiniteReturnWindow","merchantReturnDays":7,"returnMethod":"https://schema.org/ReturnByMail","returnFees":"https://schema.org/FreeReturn"}}}
+</script>
+<style>
+:root{--ink:#eaf2ff;--navy:#0a1f3d;--txt:#c3d2e8;--mut:#8ea3c2;--line:#1c3355;--paper:#060b16;--mist:#081222;--grn:#00a86b;--grn2:#00c853;--red:#ff5a6e;--amber:#ffb703;--blue:#2f7bff;--cyan:#38bdf8;--shadow:0 30px 80px rgba(0,0,0,.55),0 4px 24px rgba(37,99,235,.18);--shadow-sm:0 14px 38px rgba(0,0,0,.45)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#04070f;color:var(--txt);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::selection{background:#1d4ed8;color:var(--ink)}
+.wrap{max-width:1220px;margin:0 auto;padding:0 28px;position:relative;z-index:2}
+header{position:sticky;top:0;z-index:50;background:rgba(3,8,20,.88);backdrop-filter:blur(18px) saturate(1.4);border-bottom:1px solid rgba(56,189,248,.20)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;min-height:68px}
+.logo{font-weight:950;letter-spacing:.14em;font-size:.92rem;color:var(--ink);display:flex;align-items:center;gap:12px}
+.logo:before{content:"";width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at center,#060b16 0 12%,transparent 13%),conic-gradient(from 20deg,var(--grn2),transparent 28%,transparent 100%),repeating-radial-gradient(circle,transparent 0 6px,rgba(0,168,107,.55) 7px 8px);box-shadow:0 0 0 1px #1d4ed8,0 8px 22px rgba(37,99,235,.45);animation:radar 7s linear infinite}
+.logo span{color:var(--cyan)}
+@keyframes radar{to{transform:rotate(360deg)}}
+.btn{position:relative;overflow:hidden;display:inline-block;background:linear-gradient(135deg,#2f7bff,#0ea5e9);color:#fff;font-weight:900;padding:18px 38px;border-radius:999px;text-decoration:none;font-size:1.05rem;letter-spacing:.01em;box-shadow:0 18px 38px rgba(37,99,235,.45),inset 0 1px 0 rgba(255,255,255,.35);transition:transform .25s cubic-bezier(.2,.9,.3,1.4),box-shadow .25s}
+.btn:after{content:" →";display:inline-block;transition:transform .25s}
+.btn:before{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.45) 50%,transparent 65%);transform:translateX(-120%);transition:transform .7s}
+.btn:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 26px 52px rgba(56,189,248,.45)}
+.btn:hover:after{transform:translateX(5px)}.btn:hover:before{transform:translateX(120%)}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn.small{padding:11px 24px;font-size:.92rem}
+.btn:focus-visible,a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.hero{position:relative;padding:104px 0 76px;text-align:center;background:
+radial-gradient(720px 420px at 50% -80px,rgba(37,99,235,.34),transparent 65%),
+radial-gradient(520px 340px at 88% 18%,rgba(56,189,248,.20),transparent 65%),
+radial-gradient(460px 300px at 8% 30%,rgba(0,200,83,.10),transparent 65%),#04070f}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(96,165,250,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(96,165,250,.08) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse 90% 75% at 50% 28%,#000 30%,transparent 78%)}
+.hero:after{content:"";position:absolute;left:50%;top:86px;width:760px;height:760px;max-width:120vw;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:repeating-radial-gradient(circle,transparent 0 92px,rgba(56,189,248,.14) 93px 94px);pointer-events:none}
+.badge{display:inline-flex;gap:8px;background:#0a1c36;border:1px solid rgba(56,189,248,.35);color:#bfdbfe;border-radius:999px;padding:9px 18px;font-size:.82rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin-bottom:30px;box-shadow:0 14px 34px rgba(0,0,0,.5)}
+.badge b{color:var(--cyan)}
+.hero h1{font-size:clamp(2.7rem,6.4vw,5.1rem);line-height:.98;letter-spacing:-.045em;margin:0 auto 24px;max-width:1020px;color:var(--ink);font-weight:950;text-wrap:balance}
+.hero h1 em{font-style:normal;color:transparent;background:linear-gradient(92deg,var(--cyan),#2f7bff 55%,#7dd3fc);-webkit-background-clip:text;background-clip:text}
+.hero p{color:var(--mut);font-size:clamp(1.05rem,2vw,1.28rem);max-width:850px;margin:0 auto 34px;text-wrap:balance}
+.hero p strong{color:var(--ink)}
+.micro{color:#7d93b5;font-size:.92rem;margin-top:16px;font-weight:600}
+.vsl-hero{max-width:1060px;margin:54px auto 0;position:relative;transform:perspective(1400px) rotateX(1.2deg);transition:transform .5s}
+.vsl-hero:hover{transform:perspective(1400px) rotateX(0) translateY(-4px)}
+.vsl-hero:before{content:"";position:absolute;inset:-18px;background:linear-gradient(135deg,rgba(56,189,248,.45),rgba(37,99,235,.4),rgba(0,200,83,.18));filter:blur(34px);border-radius:36px;z-index:-1}
+.vsl-hero video{width:100%;border-radius:22px;border:6px solid #0f2a4d;box-shadow:var(--shadow);background:#02050c;display:block}
+.vsl-hero figcaption{text-align:center;color:var(--mut);margin-top:16px;font-weight:700}
+.vsl-sound{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:linear-gradient(180deg,transparent 35%,rgba(7,20,38,.72));border:0;border-radius:22px;cursor:pointer;color:#fff;font-family:inherit}
+.vsl-sound .play{width:96px;height:96px;border-radius:50%;background:linear-gradient(135deg,#38bdf8,#2563eb);color:#fff;font-size:2.5rem;display:flex;align-items:center;justify-content:center;padding-left:8px;box-shadow:0 0 0 14px rgba(56,189,248,.22),0 24px 54px rgba(37,99,235,.55);animation:pulse 1.9s ease-in-out infinite;transition:transform .25s}
+.vsl-sound:hover .play{transform:scale(1.1)}
+.vsl-sound .label{font-weight:950;font-size:1.35rem;text-shadow:0 3px 16px rgba(0,0,0,.55)}
+.vsl-sound .sub{font-weight:800;color:#bfdbfe}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 10px rgba(56,189,248,.22),0 24px 54px rgba(37,99,235,.55)}50%{box-shadow:0 0 0 24px rgba(56,189,248,.08),0 24px 54px rgba(37,99,235,.55)}}
+section{padding:96px 0;position:relative}
+section:nth-of-type(even){background:linear-gradient(180deg,#081222,#04070f)}
+section:nth-of-type(odd):not(.hero){background:#050a16}
+h2{font-size:clamp(2rem,4.4vw,3.35rem);margin:0 0 18px;line-height:1.04;letter-spacing:-.04em;color:var(--ink);font-weight:950;max-width:960px;text-wrap:balance}
+h2:before{content:"";display:block;width:64px;height:7px;border-radius:99px;background:linear-gradient(90deg,var(--cyan),var(--blue));margin-bottom:24px}
+h2 em{font-style:normal;color:var(--cyan)}
+h3{color:var(--ink);letter-spacing:-.02em;font-weight:900}
+.lead{color:var(--mut);max-width:900px;font-size:1.13rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:20px;margin-top:44px;counter-reset:mod}
+.card{position:relative;background:linear-gradient(160deg,#0a1526,#060d1a);border:1px solid var(--line);border-radius:24px;padding:32px;overflow:hidden;transition:transform .35s cubic-bezier(.2,.9,.3,1.3),box-shadow .35s,border-color .35s}
+.card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:linear-gradient(180deg,var(--cyan),var(--blue));transform:scaleY(0);transform-origin:top;transition:transform .4s}
+.card:hover{transform:translateY(-8px);box-shadow:var(--shadow-sm);border-color:#2563eb}
+.card:hover:before{transform:scaleY(1)}
+.card h3{margin:0 0 11px;font-size:1.22rem;line-height:1.25}.card p{color:var(--mut);margin:0}
+.tag{display:inline-block;font-size:.72rem;font-weight:950;letter-spacing:.14em;text-transform:uppercase;color:#7dd3fc;background:rgba(37,99,235,.18);border-radius:999px;padding:6px 12px;margin-bottom:18px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px;margin-top:42px}
+.two .card:first-child{border-top:8px solid var(--grn2)}.two .card:last-child{border-top:8px solid var(--red)}
+ul,ol{margin:12px 0;padding-left:22px;color:var(--mut)}li{margin:10px 0}strong{color:var(--ink)}
+.check{list-style:none;padding:0}.check li{padding-left:34px;position:relative}
+.check li:before{content:"✓";position:absolute;left:0;top:1px;width:23px;height:23px;border-radius:50%;background:var(--grn);color:#fff;font-weight:950;font-size:.8rem;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(0,168,107,.35)}
+figure{margin:36px 0}figcaption{color:var(--mut);font-size:.9rem;margin-top:12px;font-weight:700}
+img.shot{width:100%;border-radius:20px;border:1px solid var(--line);display:block;box-shadow:var(--shadow-sm);transition:transform .5s,box-shadow .5s}
+img.shot:hover{transform:scale(1.015);box-shadow:var(--shadow)}
+.carousel{position:relative;margin-top:44px}
+.carousel .viewport{overflow:hidden;border-radius:26px;border:6px solid #0f2a4d;background:#02050c;box-shadow:var(--shadow)}
+.carousel .track{display:flex;transition:transform .65s cubic-bezier(.22,.9,.24,1)}
+.carousel .slide{min-width:100%;margin:0}
+.carousel .slide img{width:100%;height:auto;display:block;aspect-ratio:16/7.4;object-fit:cover}
+.carousel figcaption{padding:16px 22px;background:#071426;color:#fff;font-weight:900;font-size:1rem;margin:0}
+.carousel figcaption span{color:#93b4dd;font-weight:600}
+.car-btn{position:absolute;top:44%;transform:translateY(-50%);width:56px;height:56px;border-radius:50%;border:1px solid rgba(56,189,248,.35);background:#0d2140;color:#eaf2ff;font-size:2rem;cursor:pointer;display:flex;align-items:center;justify-content:center;z-index:3;box-shadow:0 16px 38px rgba(0,0,0,.55);transition:all .25s}
+.car-btn:hover{background:#2563eb;color:#fff;transform:translateY(-50%) scale(1.12)}
+.car-prev{left:18px}.car-next{right:18px}
+.car-dots{display:flex;gap:7px;justify-content:center;margin-top:20px;flex-wrap:wrap}
+.car-dots button{width:9px;height:9px;border-radius:99px;border:0;background:#1e3a5f;cursor:pointer;padding:0;transition:all .3s}
+.car-dots button.on{width:34px;background:var(--cyan)}
+.carousel.provas .slide img{aspect-ratio:auto;object-fit:contain;background:#0a1526;max-height:580px}
+.car-count{text-align:center;color:var(--mut);font-weight:800;margin-top:10px;font-variant-numeric:tabular-nums}
+.car-hint{text-align:center;margin-top:16px}
+.car-hint .pill{display:inline-block;background:#0d2140;border:1px solid rgba(56,189,248,.35);color:#fff;font-weight:800;padding:12px 22px;border-radius:999px;box-shadow:0 14px 34px rgba(0,0,0,.5)}
+.car-hint .pill b{color:var(--cyan)}.car-hint .arrow{display:inline-block;animation:swipe 1.3s ease-in-out infinite}
+@keyframes swipe{50%{transform:translateX(7px)}}
+.feature{display:grid;grid-template-columns:1.35fr 1fr;gap:52px;align-items:center;margin-top:72px}
+.feature.rev{grid-template-columns:1fr 1.35fr}
+.feature figure{margin:0;position:relative}
+.feature figure:before{content:"";position:absolute;inset:18px -18px -18px 18px;background:linear-gradient(135deg,#0b2a5b,#123a6e);border-radius:24px;z-index:-1}
+.feature h3{font-size:1.65rem;margin:0 0 12px;line-height:1.15}.feature p{color:var(--mut);font-size:1.06rem;margin:0}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:20px;margin-top:44px;counter-reset:passo}
+.step{background:linear-gradient(160deg,#0a1526,#060d1a);border:1px solid var(--line);border-radius:24px;padding:32px;transition:transform .3s,box-shadow .3s}
+.step:hover{transform:translateY(-7px) rotate(-.4deg);box-shadow:var(--shadow-sm)}
+.step:before{counter-increment:passo;content:counter(passo);display:flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:16px;background:#0d2a52;color:#7dd3fc;font-weight:950;font-size:1.3rem;margin-bottom:20px;box-shadow:8px 8px 0 #123a6e}
+.step h3{margin:0 0 9px;font-size:1.15rem}.step p{color:var(--mut);margin:0}
+.offer{position:relative;text-align:center;background:radial-gradient(560px 300px at 50% -60px,rgba(37,99,235,.35),transparent 65%),#071426;border:2px solid #2563eb;border-radius:34px;padding:64px 36px;box-shadow:14px 14px 0 #0b2a5b,var(--shadow);max-width:920px;margin:0 auto;overflow:hidden}
+.offer h2{margin-left:auto;margin-right:auto}.offer h2:before{margin-left:auto;margin-right:auto}
+.price{font-size:clamp(3.4rem,8vw,5.4rem);line-height:1;font-weight:950;letter-spacing:-.055em;color:var(--ink);margin:22px 0 12px}
+.price small{display:block;font-size:1rem;color:var(--cyan);font-weight:900;letter-spacing:.08em;text-transform:uppercase;margin-top:12px}
+details{background:linear-gradient(160deg,#0a1526,#060d1a);border:1px solid var(--line);border-radius:18px;padding:20px 24px;margin:12px 0;transition:border-color .25s,box-shadow .25s}
+details:hover,details[open]{border-color:#2563eb;box-shadow:var(--shadow-sm)}
+summary{cursor:pointer;font-weight:900;color:var(--ink);font-size:1.05rem}details p{color:var(--mut)}
+.warn{border:1px solid #8a6d1f;background:rgba(255,183,3,.08);border-radius:18px;padding:20px 24px;color:#f5d67b;font-weight:600}
+footer{padding:52px 0 64px;background:#02050c;color:#8ea3c2;border-top:1px solid rgba(56,189,248,.18);font-size:.94rem;text-align:center}
+footer a{color:var(--cyan);text-decoration:none;font-weight:800}footer a:hover{text-decoration:underline}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px;margin-top:30px}.gallery figure{margin:0}
+.vsl{max-width:980px;margin:40px auto 0}.vsl video{width:100%;border-radius:22px;border:6px solid #0f2a4d;background:#02050c;display:block;box-shadow:var(--shadow)}
+@media(max-width:820px){.feature,.feature.rev{grid-template-columns:1fr;gap:24px}.feature.rev figure{order:-1}}
+@media(max-width:760px){.sticky-buy{position:fixed;left:14px;right:14px;bottom:14px;z-index:999;background:linear-gradient(135deg,#2f7bff,#0ea5e9);color:#fff;text-align:center;padding:17px;border-radius:999px;font-weight:950;text-decoration:none;box-shadow:0 20px 44px rgba(37,99,235,.5)}body{padding-bottom:86px}}
+@media(min-width:761px){.sticky-buy{display:none}}
+@media(max-width:640px){.wrap{padding:0 19px}.hero{padding:64px 0 48px}section{padding:64px 0}.btn{width:100%;max-width:440px}.btn.small{width:auto;padding:10px 18px}.logo{letter-spacing:.08em;font-size:.8rem}.car-btn{width:44px;height:44px}.car-prev{left:10px}.car-next{right:10px}.carousel .slide img{aspect-ratio:4/3}.offer{padding:44px 22px;box-shadow:8px 8px 0 #0b2a5b}.card,.step{padding:25px}.vsl-hero video,.carousel .viewport{border-width:4px;border-radius:18px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* Melhorias 28/12: confiança, bônus, sticky, acessibilidade e performance visual */
+.skip-link{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+.skip-link:focus{left:16px;top:16px;width:auto;height:auto;z-index:1000;background:#fff;color:#04101f;padding:12px 18px;border-radius:999px;font-weight:900}
+.trust-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:20px auto 0;max-width:920px}
+.trust-row span{display:inline-flex;align-items:center;gap:8px;background:rgba(10,28,54,.82);border:1px solid rgba(56,189,248,.32);color:#dbeafe;border-radius:999px;padding:9px 14px;font-size:.88rem;font-weight:800}
+.trust-row b{color:var(--cyan)}
+.bonus-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;max-width:760px;margin:24px auto;text-align:left}
+.bonus{background:linear-gradient(160deg,rgba(37,99,235,.18),rgba(4,10,24,.72));border:1px solid rgba(56,189,248,.38);border-radius:20px;padding:20px}
+.bonus .tag{margin-bottom:10px}.bonus h3{margin:0 0 6px;font-size:1.05rem}.bonus p{margin:0;color:var(--mut);font-size:.95rem}
+.offer .micro strong{color:#fff}
+section{content-visibility:auto;contain-intrinsic-size:auto 720px}
+img{max-width:100%;height:auto}
+summary{min-height:44px;display:flex;align-items:center}
+.car-dots button{min-width:24px;min-height:24px;background:transparent;position:relative}
+.car-dots button:after{content:"";position:absolute;left:50%;top:50%;width:9px;height:9px;border-radius:99px;background:#1e3a5f;transform:translate(-50%,-50%);transition:all .3s}
+.car-dots button.on{width:44px;background:transparent}.car-dots button.on:after{width:34px;background:var(--cyan)}
+@media(max-width:760px){.sticky-buy{bottom:calc(14px + env(safe-area-inset-bottom));min-height:56px;display:flex;align-items:center;justify-content:center}.trust-row span{font-size:.82rem;padding:8px 11px}.hero{padding-top:72px}}
+@media(min-width:761px){.sticky-buy{display:none!important}}
+
+/* CRO 28/12 */
+.cta-band{text-align:center;margin:48px auto 0;max-width:820px;background:linear-gradient(160deg,rgba(37,99,235,.16),rgba(4,10,24,.7));border:1px solid rgba(56,189,248,.35);border-radius:26px;padding:32px 24px}
+.cta-band p{color:var(--mut);margin:0 auto 20px;max-width:640px}.cta-band .micro{margin-top:14px}
+.hero-price{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;margin-top:18px;color:#dbeafe;font-weight:800}.hero-price b{font-size:1.35rem;color:#fff}.hero-price span{color:var(--mut);font-weight:700}
+.guarantee{display:flex;gap:18px;align-items:center;text-align:left;max-width:760px;margin:28px auto 0;background:rgba(0,168,107,.10);border:1px solid rgba(0,200,83,.45);border-radius:22px;padding:22px}
+.guarantee .seal{flex:0 0 76px;width:76px;height:76px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle,#06351f,#04150d);border:2px solid var(--grn2);color:#fff;font-weight:950;line-height:1}.guarantee .seal b{font-size:1.5rem}.guarantee .seal small{font-size:.62rem;letter-spacing:.12em}.guarantee p{margin:0;color:var(--mut)}.guarantee strong{color:#fff}
+.value-stack{text-align:left;max-width:760px;margin:26px auto;background:rgba(4,10,24,.55);border:1px solid var(--line);border-radius:22px;padding:24px}.value-stack div{display:flex;justify-content:space-between;gap:18px;padding:10px 0;border-bottom:1px solid rgba(56,189,248,.14);color:var(--mut)}.value-stack div:last-child{border:0}.value-stack b{color:var(--cyan);white-space:nowrap}
+.final-cta{text-align:center}.final-cta h2{margin-inline:auto}.final-cta h2:before{margin-inline:auto}.final-cta .lead{margin-inline:auto}
+@media(max-width:640px){.guarantee{flex-direction:column;text-align:center}.value-stack div{flex-direction:column;gap:2px}.cta-band{padding:26px 18px}}
+
+/* Apple-style premium refinement 28/12 — dark azul/preto, sem copiar marca */
+:root{--ink:#f5f7fa;--txt:#e8edf5;--mut:#a1a9b8;--line:rgba(255,255,255,.10);--blue:#2997ff;--cyan:#53c7ff;--shadow:0 30px 90px rgba(0,0,0,.55);--shadow-sm:0 18px 50px rgba(0,0,0,.42)}
+body{background:#000;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text",Inter,"Segoe UI",Roboto,Arial,sans-serif;letter-spacing:-.011em;line-height:1.55}
+.wrap{max-width:1180px;padding:0 32px}
+header{background:rgba(0,0,0,.72);backdrop-filter:blur(22px) saturate(1.8);border-bottom:1px solid rgba(255,255,255,.08)}
+header .wrap{min-height:56px}.logo{font-weight:700;letter-spacing:.02em;font-size:.95rem}.logo:before{width:28px;height:28px;box-shadow:0 0 0 1px rgba(83,199,255,.5),0 6px 18px rgba(41,151,255,.35)}
+.btn{background:#0071e3;box-shadow:none;font-weight:600;letter-spacing:-.01em;padding:15px 32px;font-size:1rem}
+.btn:before{display:none}.btn:hover{background:#0077ed;transform:none;box-shadow:0 12px 34px rgba(0,113,227,.35)}
+.btn.small{padding:8px 18px;font-size:.86rem}
+.hero{padding:132px 0 96px;background:radial-gradient(900px 520px at 50% -120px,rgba(41,151,255,.28),transparent 65%),radial-gradient(620px 380px at 90% 10%,rgba(83,199,255,.12),transparent 65%),#000}
+.hero:before{background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:72px 72px}
+.hero:after{opacity:.55}
+.badge{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#d6deea;box-shadow:none;font-weight:600;letter-spacing:.04em}
+.hero h1{font-size:clamp(3rem,7vw,5.6rem);line-height:1.02;letter-spacing:-.035em;font-weight:800}
+.hero h1 em{background:linear-gradient(92deg,#53c7ff,#2997ff 55%,#a8d8ff);-webkit-background-clip:text;background-clip:text}
+.hero p{font-size:clamp(1.08rem,2vw,1.32rem);color:var(--mut);font-weight:500}
+.trust-row span{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.10);color:#cfd8e6;font-weight:600}
+.vsl-hero{max-width:1020px;margin-top:64px;transform:none}.vsl-hero:hover{transform:translateY(-3px)}
+.vsl-hero:before{background:linear-gradient(135deg,rgba(83,199,255,.35),rgba(41,151,255,.28));filter:blur(46px)}
+.vsl-hero video{border:1px solid rgba(255,255,255,.14);border-radius:28px}
+.vsl-sound{border-radius:28px}.vsl-sound .play{background:rgba(0,113,227,.92);box-shadow:0 18px 50px rgba(0,113,227,.45);animation:none;width:88px;height:88px}
+section{padding:118px 0}section:nth-of-type(even),section:nth-of-type(odd):not(.hero){background:#000}
+section:nth-of-type(even){background:linear-gradient(180deg,#05070c,#000)}
+h2{font-size:clamp(2.15rem,4.8vw,3.7rem);line-height:1.06;letter-spacing:-.032em;font-weight:800}
+h2:before{width:44px;height:4px;background:var(--blue);margin-bottom:26px}
+h3{font-weight:700;letter-spacing:-.02em}.lead{font-size:1.16rem;color:var(--mut)}
+.grid,.two,.steps{gap:18px;margin-top:52px}
+.card,.step,details{background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.025));border:1px solid rgba(255,255,255,.10);border-radius:28px;box-shadow:none}
+.card{padding:36px}.card:before{display:none}.card:hover,.step:hover{transform:translateY(-4px);border-color:rgba(83,199,255,.35);box-shadow:var(--shadow-sm)}
+.tag{color:#8fd3ff;background:rgba(41,151,255,.14);font-weight:700;letter-spacing:.10em}
+.check li:before{background:#0071e3;box-shadow:none}
+.carousel .viewport{border:1px solid rgba(255,255,255,.14);border-radius:28px}
+.carousel figcaption{background:#0a0d14;color:#f5f7fa;font-weight:600;padding:18px 24px}
+.car-btn{background:rgba(20,24,34,.88);border-color:rgba(255,255,255,.16);box-shadow:0 12px 34px rgba(0,0,0,.5)}
+.car-btn:hover{background:#0071e3;transform:translateY(-50%) scale(1.06)}
+.feature{gap:64px;margin-top:84px}.feature figure:before{background:linear-gradient(135deg,rgba(41,151,255,.28),rgba(83,199,255,.10));border-radius:28px}
+img.shot{border-radius:24px;border-color:rgba(255,255,255,.12)}
+.step:before{background:rgba(41,151,255,.14);color:#8fd3ff;box-shadow:none;border-radius:18px}
+.cta-band{background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.025));border:1px solid rgba(255,255,255,.10);border-radius:30px;padding:40px 30px;margin-top:56px}
+.cta-band h3{font-size:1.45rem;margin:0 0 10px}
+/* Card da oferta premium */
+.offer{max-width:980px;padding:76px 52px;border-radius:36px;border:1px solid rgba(83,199,255,.32);background:radial-gradient(720px 360px at 50% -100px,rgba(41,151,255,.34),transparent 68%),linear-gradient(180deg,#0a1120,#05070c);box-shadow:0 40px 110px rgba(0,0,0,.65),inset 0 1px 0 rgba(255,255,255,.10)}
+.offer:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.06),transparent 32%);pointer-events:none}
+.offer>*{position:relative}
+.offer h2{font-size:clamp(2.2rem,5vw,3.9rem)}
+.offer .lead{font-size:1.18rem}
+.offer .bonus-grid{max-width:820px;gap:16px;margin:30px auto}
+.bonus{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.11);border-radius:24px;padding:24px}
+.bonus h3{font-size:1.12rem}
+.value-stack{max-width:820px;background:rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.10);border-radius:24px;padding:8px 26px;margin:28px auto}
+.value-stack div{padding:14px 0;border-bottom-color:rgba(255,255,255,.08)}
+.value-stack b{color:#8fd3ff;font-weight:700}
+.price{font-size:clamp(4rem,9vw,6.4rem);letter-spacing:-.045em;font-weight:800;margin:34px 0 10px}
+.price small{color:#8fd3ff;font-size:.92rem;font-weight:700;letter-spacing:.10em;margin-top:14px}
+.offer .btn{padding:18px 44px;font-size:1.08rem;margin-top:18px}
+.guarantee{max-width:820px;background:rgba(48,209,88,.07);border:1px solid rgba(48,209,88,.28);border-radius:26px;padding:26px;margin-top:34px}
+.guarantee .seal{background:rgba(48,209,88,.10);border:1px solid rgba(48,209,88,.55);width:82px;height:82px;flex-basis:82px}
+details{padding:22px 26px;border-radius:22px}summary{font-weight:650}
+.warn{border-radius:22px;background:rgba(255,183,3,.06)}
+footer{background:#000;border-top:1px solid rgba(255,255,255,.08);padding:64px 0 76px}
+footer a{color:#8fd3ff;font-weight:600}
+@media(max-width:760px){.sticky-buy{background:#0071e3;box-shadow:0 16px 42px rgba(0,113,227,.42);font-weight:700}}
+@media(max-width:640px){.wrap{padding:0 22px}.hero{padding:88px 0 64px}section{padding:76px 0}.offer{padding:52px 24px;border-radius:30px}.card,.step{padding:28px}.btn{max-width:460px}}
+/* Card da oferta compacto e elegante */
+#oferta{padding:84px 0}
+.offer{max-width:720px;padding:44px 40px;border-radius:28px;border:1px solid rgba(143,211,255,.22);background:radial-gradient(520px 240px at 50% -80px,rgba(41,151,255,.24),transparent 68%),linear-gradient(180deg,#0a101d,#05070c);box-shadow:0 24px 70px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.08)}
+.offer h2{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.08;margin-bottom:14px}
+.offer h2:before{margin-bottom:18px}
+.offer .lead{font-size:1.02rem;line-height:1.55;max-width:580px;margin:0 auto}
+.offer .bonus-grid{max-width:600px;gap:12px;margin:24px auto 0}
+.bonus{border-radius:18px;padding:18px 20px;text-align:left}
+.bonus h3{font-size:1rem;margin-bottom:6px}.bonus p{font-size:.94rem;line-height:1.5}
+.value-stack{max-width:600px;border-radius:18px;padding:4px 20px;margin:18px auto 0}
+.value-stack div{padding:10px 0;font-size:.96rem}
+.price{font-size:clamp(3rem,7vw,4.4rem);margin:26px 0 6px;font-weight:800}
+.price small{font-size:.78rem;margin-top:10px}
+.offer .micro{font-size:.9rem;line-height:1.5;max-width:560px;margin:8px auto}
+.offer .btn{padding:15px 36px;font-size:1rem;margin-top:16px}
+.guarantee{max-width:600px;border-radius:20px;padding:20px 22px;margin:24px auto 0;gap:16px;text-align:left}
+.guarantee .seal{width:62px;height:62px;flex-basis:62px;font-size:.82rem}
+.guarantee h3{font-size:1.05rem;margin-bottom:6px}.guarantee p{font-size:.94rem;line-height:1.55}
+@media(max-width:640px){#oferta{padding:64px 0}.offer{padding:34px 20px;border-radius:24px}.offer .bonus-grid{grid-template-columns:1fr}.guarantee{flex-direction:column;text-align:center;align-items:center}}
+/* Novo card da oferta — Midnight Glass, compacto premium dark azul/preto */
+#oferta{padding:76px 0}
+.offer{max-width:680px;padding:42px 38px 38px;border-radius:32px;border:1px solid rgba(148,197,255,.20);background:radial-gradient(460px 220px at 18% -70px,rgba(0,113,227,.30),transparent 66%),radial-gradient(380px 200px at 88% 0,rgba(41,151,255,.14),transparent 62%),linear-gradient(180deg,#0b1220 0%,#05080f 58%,#03060c 100%);box-shadow:0 30px 80px rgba(0,0,0,.62),0 0 0 1px rgba(255,255,255,.025),inset 0 1px 0 rgba(255,255,255,.10),inset 0 -1px 0 rgba(0,113,227,.14)}
+.offer:before{content:"";position:absolute;inset:0 0 auto;height:1px;background:linear-gradient(90deg,transparent,rgba(143,211,255,.75),rgba(0,113,227,.25),transparent);pointer-events:none}
+.offer:after{content:"";position:absolute;width:280px;height:280px;right:-130px;top:-150px;border-radius:50%;background:rgba(0,113,227,.20);filter:blur(56px);pointer-events:none}
+.offer>*{position:relative;z-index:1}
+.offer>p.micro:first-child{display:inline-flex;align-items:center;gap:8px;margin:0 auto 20px;padding:7px 13px;border:1px solid rgba(143,211,255,.24);border-radius:999px;background:rgba(0,113,227,.10);color:#8fd3ff!important;font-size:.72rem;font-weight:700;letter-spacing:.16em!important}
+.offer>p.micro:first-child:before{content:"";width:6px;height:6px;border-radius:50%;background:#2997ff;box-shadow:0 0 12px rgba(41,151,255,.95)}
+.offer h2{max-width:560px;margin:0 auto 16px;font-size:clamp(1.95rem,4.4vw,2.65rem);line-height:1.07;letter-spacing:-.035em;font-weight:780;color:#f5f9ff}
+.offer h2:before{display:none}
+.offer .lead{max-width:540px;margin:0 auto 24px!important;font-size:1rem;line-height:1.62;color:#a9b8cc}
+.offer .lead strong{color:#fff;font-weight:700}
+.offer>div:nth-of-type(1){max-width:560px!important;margin:0 auto!important;padding:8px 20px;border:1px solid rgba(255,255,255,.09);border-radius:22px;background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.018));line-height:1.45!important;text-align:left;box-shadow:inset 0 1px 0 rgba(255,255,255,.05)}
+.offer>div:nth-of-type(1)>div{padding:11px 0;border-bottom:1px solid rgba(255,255,255,.07);color:#dbe7f5;font-size:.95rem}
+.offer>div:nth-of-type(1)>div:last-child{border-bottom:0}
+.offer .bonus-grid{max-width:560px;grid-template-columns:1fr 1fr;gap:12px;margin:14px auto 0}
+.offer .bonus{padding:18px;border-radius:20px;border:1px solid rgba(143,211,255,.15);background:linear-gradient(180deg,rgba(0,113,227,.10),rgba(255,255,255,.025));text-align:left}
+.offer .bonus .tag{display:inline-block;margin-bottom:10px;padding:5px 9px;border-radius:999px;background:rgba(41,151,255,.14);color:#8fd3ff;font-size:.66rem;font-weight:750;letter-spacing:.12em;text-transform:uppercase}
+.offer .bonus h3{margin:0 0 6px;font-size:.99rem;letter-spacing:-.015em;color:#fff}
+.offer .bonus p{margin:0;font-size:.9rem;line-height:1.52;color:#9fb0c5}
+.offer .value-stack{max-width:560px;margin:14px auto 0;padding:4px 20px;border:1px solid rgba(255,255,255,.09);border-radius:20px;background:rgba(0,0,0,.28)}
+.offer .value-stack div{padding:10px 0;border-bottom:1px solid rgba(255,255,255,.07);font-size:.94rem;color:#aebdd0}
+.offer .value-stack div:last-child{border-bottom:0}
+.offer .value-stack b{color:#8fd3ff;font-weight:700}
+.offer .price{margin:28px 0 4px;font-size:clamp(3.1rem,7vw,4.15rem);line-height:1;letter-spacing:-.05em;font-weight:820;background:linear-gradient(180deg,#fff 18%,#b9dcff 72%,#5eb1ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.offer .price small{display:block;margin-top:12px;font-size:.74rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#8fd3ff;-webkit-text-fill-color:#8fd3ff}
+.offer .micro{max-width:520px;margin:9px auto 0;font-size:.88rem;line-height:1.55;color:#8fa2ba}
+.offer .micro strong{color:#eaf4ff}
+.offer .btn{display:block;width:min(100%,430px);margin:22px auto 0;padding:16px 30px;border-radius:999px;background:#0071e3;color:#fff;font-size:1rem;font-weight:700;letter-spacing:-.01em;box-shadow:0 14px 34px rgba(0,113,227,.38),inset 0 1px 0 rgba(255,255,255,.28);transition:transform .22s ease,background .22s ease,box-shadow .22s ease}
+.offer .btn:hover{background:#0077ed;transform:translateY(-2px);box-shadow:0 18px 42px rgba(0,113,227,.46),inset 0 1px 0 rgba(255,255,255,.30)}
+.offer .btn:focus-visible{outline:3px solid rgba(143,211,255,.75);outline-offset:4px}
+.offer>div.micro{margin-top:18px}
+.offer .guarantee{max-width:560px;margin:22px auto 0;padding:18px 20px;gap:16px;border-radius:20px;border:1px solid rgba(143,211,255,.18);background:linear-gradient(180deg,rgba(0,113,227,.09),rgba(255,255,255,.025));text-align:left}
+.offer .guarantee .seal{width:58px;height:58px;flex:0 0 58px;border:1px solid rgba(143,211,255,.55);background:radial-gradient(circle at 35% 25%,rgba(41,151,255,.34),rgba(3,10,24,.92) 68%);color:#fff;box-shadow:0 0 0 5px rgba(0,113,227,.08),inset 0 1px 0 rgba(255,255,255,.22)}
+.offer .guarantee p{font-size:.92rem;line-height:1.58;color:#a9b8cc}
+.offer .guarantee strong{color:#fff}
+@media(max-width:640px){#oferta{padding:60px 0}.offer{padding:34px 20px 30px;border-radius:26px}.offer .bonus-grid{grid-template-columns:1fr}.offer>div:nth-of-type(1),.offer .value-stack{padding-left:16px;padding-right:16px}.offer .guarantee{flex-direction:row;text-align:left;align-items:center;padding:16px}.offer .guarantee .seal{width:52px;height:52px;flex-basis:52px}}
+@media(max-width:420px){.offer .guarantee{flex-direction:column;text-align:center}.offer .btn{padding:15px 20px}}
+@media(prefers-reduced-motion:reduce){.offer .btn{transition:none}.offer .btn:hover{transform:none}}
+
+/* Player VSL final: 16/9 exato, sem faixas pretas, grande PC/celular */
+.vsl-hero{width:min(1240px,96vw);max-width:1240px;margin:54px auto 0;position:relative}
+.vsl-frame{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:28px;border:1px solid rgba(255,255,255,.14);box-shadow:var(--shadow);background:#000;line-height:0}
+.vsl-frame video{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:16/9;object-fit:cover;object-position:center;display:block;border:0;border-radius:0;background:#000}
+.vsl-frame .vsl-sound{position:absolute;inset:0;width:100%;height:100%;border-radius:0;line-height:1.2}
+@media(max-width:640px){.vsl-hero{width:100vw;max-width:100vw;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw)}.vsl-frame{border-radius:0;border-left:0;border-right:0}.vsl-hero figcaption{padding:0 19px}}
+/* Sem luminosidade neon na frente das imagens e do vídeo — visualização limpa 29/12 */
+.vsl-hero:before,.feature figure:before{display:none!important}
+.vsl-hero,.vsl-hero:hover{transform:none}
+.vsl-frame,.vsl-hero video,.vsl video,img.shot,img.shot:hover,.carousel .viewport,.gallery img,.feature img{box-shadow:none!important;filter:none!important}
+.vsl-frame,.carousel .viewport{border:1px solid rgba(255,255,255,.10)}
+img.shot{border:1px solid rgba(255,255,255,.10)}
+img.shot:hover{transform:none}
+.vsl-sound{background:transparent!important}
+.vsl-sound .play{box-shadow:none!important;animation:none!important;background:rgba(0,113,227,.95)}
+.vsl-sound:hover .play{transform:none}
+.vsl-sound .label,.vsl-sound .sub{text-shadow:none;background:rgba(0,0,0,.62);padding:6px 14px;border-radius:999px}
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','2449758692221749');
+fbq('track','PageView');
+fbq('track','ViewContent',{content_name:'TRADING SMC PRO',content_type:'product',value:197.00,currency:'BRL'});
+document.addEventListener('click',function(e){var a=e.target.closest('a[href*="pay.abacash.com/checkout/trading-smc-pro"]');if(a&&window.fbq){var pos=a.getAttribute('data-cta')||'unknown';fbq('track','AddToCart',{content_name:'TRADING SMC PRO',value:197.00,currency:'BRL',cta_position:pos});fbq('track','InitiateCheckout',{content_name:'TRADING SMC PRO',value:197.00,currency:'BRL',num_items:1,cta_position:pos});fbq('trackCustom','CTAClick',{content_name:'TRADING SMC PRO',cta_position:pos});}});
+(function(){var marks=[25,50,75,90],sent={};addEventListener('scroll',function(){var h=document.documentElement;var pct=(h.scrollTop+h.clientHeight)/h.scrollHeight*100;marks.forEach(function(m){if(pct>=m&&!sent[m]){sent[m]=1;if(window.fbq)fbq('trackCustom','ScrollDepth',{percent:m,content_name:'TRADING SMC PRO'});}});},{passive:true});
+document.addEventListener('click',function(e){if(!window.fbq)return;var v=e.target.closest('video');if(v)fbq('trackCustom','VSLPlay',{content_name:'TRADING SMC PRO'});var f=e.target.closest('summary');if(f)fbq('trackCustom','FAQOpen',{content_name:'TRADING SMC PRO',question:f.textContent.trim()});var o=e.target.closest('a[href^="mailto:"]');if(o)fbq('track','Contact',{content_name:'TRADING SMC PRO'});});
+setTimeout(function(){if(window.fbq)fbq('trackCustom','Engaged30s',{content_name:'TRADING SMC PRO'});},30000);})();
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2449758692221749&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel Code -->
+<meta name="google-site-verification" content="g6RxgEo_TPNu2OT8_GZfLIxljApLXkfeTP58MIdMsh8" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MQCCJ0GVKR"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-MQCCJ0GVKR');document.addEventListener('click',function(e){var a=e.target.closest('a[href*="pay.abacash.com/checkout/trading-smc-pro"]');if(a)gtag('event','begin_checkout',{currency:'BRL',value:197.00,cta_position:a.getAttribute('data-cta')||'unknown',items:[{item_name:'TRADING SMC PRO'}]});gtag('event','cta_click',{cta_position:a.getAttribute('data-cta')||'unknown',value:197.00,currency:'BRL'});});</script><meta name="p:domain_verify" content="5d7b7f96720d0e1ae3d2717dc6b427f6"/>
+<style id="tema-branco-dts-v2">
+/* V2: mesma estrutura/copy da página atual, padrões novos fundo branco + DTS */
+:root{--ink:#0a1f3d;--navy:#0a1f3d;--txt:#24344d;--mut:#5b6b82;--line:#dbe4f0;--paper:#fff;--mist:#f4f8fc;--blue:#0071e3;--cyan:#0a84ff;--shadow:0 24px 60px rgba(10,31,61,.14);--shadow-sm:0 14px 36px rgba(10,31,61,.10)}
+body{background:#fff;color:var(--txt)}
+header{background:rgba(255,255,255,.88);border-bottom:1px solid var(--line);color:var(--ink)}
+.logo{color:var(--ink)}
+.hero{background:radial-gradient(900px 520px at 50% -120px,rgba(0,113,227,.10),transparent 65%),#fff;color:var(--ink)}
+.hero:before{background-image:linear-gradient(rgba(10,31,61,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(10,31,61,.05) 1px,transparent 1px)}
+.hero:after{opacity:.35}
+.hero h1,h1,h2,h3{color:var(--ink)}
+.hero p,.lead{color:var(--mut)}
+.badge{background:#eef5ff;border-color:#cfe2fb;color:#174a7c}
+.trust-row span{background:#f4f8fc;border-color:var(--line);color:#24344d}
+.hero-price{color:#24344d}.hero-price b{color:var(--ink)}
+.dts-hero{max-width:1060px;margin:48px auto 0}
+.dts-hero img{width:100%;height:auto;display:block;border-radius:24px;border:1px solid var(--line)}
+.dts-hero figcaption{text-align:center;color:var(--mut);margin-top:14px;font-weight:700}
+.vsl-hero:before{display:none!important}
+.vsl-frame,.vsl-hero video,.vsl video{border:1px solid var(--line)!important;border-radius:24px;background:#fff}
+section,section:nth-of-type(even),section:nth-of-type(odd):not(.hero){background:#fff;color:var(--txt)}
+section:nth-of-type(even){background:#f7fafd}
+.card,.step,details,.cta-band,.bonus{background:#fff;border:1px solid var(--line);color:var(--txt);box-shadow:var(--shadow-sm)}
+.card:hover,.step:hover{border-color:#b9d4f5}
+.tag{color:#0a5fc0;background:#e6f1fe}
+.carousel .viewport{border:1px solid var(--line);background:#fff}
+.carousel figcaption{background:#fff;color:var(--ink);border-top:1px solid var(--line)}
+.carousel.provas .slide img{background:#fff}
+.car-btn{background:#fff;border-color:var(--line);color:var(--ink);box-shadow:var(--shadow-sm)}
+.car-dots button:after{background:#c3d2e8}.car-dots button.on:after{background:var(--blue)}
+.car-hint .pill{background:#fff;border-color:var(--line);color:var(--ink)}
+img.shot,.feature img,.gallery img{border:1px solid var(--line)}
+.feature figure:before{display:none!important}
+.step:before{background:#e6f1fe;color:#0a5fc0}
+.offer{background:radial-gradient(720px 360px at 50% -100px,rgba(0,113,227,.10),transparent 68%),#fff;border:1px solid #b9d4f5;box-shadow:var(--shadow);color:var(--txt)}
+.value-stack{background:#f7fafd;border-color:var(--line)}
+.value-stack div{border-bottom-color:var(--line);color:var(--mut)}
+.value-stack b{color:#0a5fc0}
+.offer .micro strong,.guarantee strong{color:var(--ink)}
+.guarantee{background:rgba(0,168,107,.07);border-color:rgba(0,168,107,.35)}
+.guarantee p{color:var(--mut)}
+.warn{background:#fff8e6;border-color:#e8cf8a;color:#6b5510}
+footer{background:#f7fafd;color:var(--mut);border-top:1px solid var(--line)}
+footer a{color:#0a5fc0}
+a{color:#0a5fc0}
+.btn,.sticky-buy{color:#fff}
+.micro{color:var(--mut)}
+@media(max-width:640px){.dts-hero{margin-top:32px}.dts-hero img{border-radius:16px}}
+.offer .lead strong,.offer .bonus h3{color:var(--ink)}.price{color:var(--ink)}.price small{color:#0a5fc0}.offer .guarantee strong{color:var(--ink)}
+/* Card oferta destaque forte */
+.offer{background:linear-gradient(165deg,#0d2a52,#0a1f3d 55%,#071630);border:2px solid #16a34a;border-radius:32px;box-shadow:0 36px 90px rgba(10,31,61,.38),0 10px 28px rgba(22,163,74,.22);color:#eaf2ff;padding:52px 40px}
+.offer h2{color:#fff;font-size:clamp(2.2rem,5vw,3.4rem)}
+.offer .lead{color:#c9dcf5}.offer .lead strong{color:#fff}
+.offer>div{color:#eaf2ff}
+.offer .bonus{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.20);color:#dbeafe;box-shadow:none}
+.offer .bonus h3{color:#fff}.offer .bonus p{color:#c9dcf5}
+.offer .value-stack{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18)}
+.offer .value-stack div{color:#dbeafe;border-bottom-color:rgba(255,255,255,.14)}
+.offer .value-stack b{color:#4ade80}
+.offer .price{background:none;-webkit-background-clip:initial;background-clip:initial;color:#fff;-webkit-text-fill-color:#fff;font-size:clamp(4.2rem,10vw,7rem);font-weight:950;letter-spacing:-.04em;line-height:.95;margin:36px 0 10px;text-shadow:0 6px 30px rgba(0,0,0,.35)}
+.offer .price small{color:#4ade80;-webkit-text-fill-color:#4ade80;font-size:.95rem;font-weight:900;letter-spacing:.12em}
+.offer .micro{color:#c9dcf5}.offer .micro strong{color:#fff}
+.offer .btn{background:#16a34a;color:#fff;font-size:1.25rem;font-weight:950;padding:22px 44px;border-radius:999px;border:2px solid #22c55e;box-shadow:0 18px 44px rgba(22,163,74,.45);margin:22px auto 18px;display:inline-block}
+.offer .btn:hover{background:#15803d;transform:translateY(-2px)}
+.offer .guarantee{background:rgba(22,163,74,.14);border:1px solid rgba(74,222,128,.55)}
+.offer .guarantee strong{color:#fff}.offer .guarantee p{color:#dbeafe}
+@media(max-width:640px){.offer{padding:38px 22px;border-radius:26px}.offer .btn{width:100%;padding:20px 18px;font-size:1.12rem}}
+/* Card oferta simplificado: menor, compacto e elegante */
+#oferta{padding:56px 0}
+.offer{max-width:560px;padding:32px 30px 28px;border-radius:26px;border-width:1.5px;box-shadow:0 24px 60px rgba(10,31,61,.34),0 8px 22px rgba(22,163,74,.18)}
+.offer>p.micro:first-child{margin-bottom:12px!important;padding:5px 11px}
+.offer h2{font-size:clamp(1.75rem,4vw,2.35rem);line-height:1.08;margin-bottom:10px}
+.offer .lead{font-size:.96rem;line-height:1.5;max-width:470px;margin-bottom:16px!important}
+.offer>div:nth-of-type(1){max-width:470px!important;padding:4px 16px;border-radius:16px;font-size:.88rem;line-height:1.45!important}
+.offer>div:nth-of-type(1)>div{padding:7px 0;font-size:.88rem}
+.offer .bonus-grid{max-width:470px;gap:9px;margin-top:10px}
+.offer .bonus{padding:13px 14px;border-radius:15px}
+.offer .bonus .tag{margin-bottom:6px;padding:3px 8px;font-size:.6rem}
+.offer .bonus h3{font-size:.9rem;margin-bottom:3px}
+.offer .bonus p{font-size:.82rem;line-height:1.42}
+.offer .value-stack{max-width:470px;margin-top:10px;padding:2px 16px;border-radius:15px}
+.offer .value-stack div{padding:6px 0;font-size:.86rem}
+.offer .price{font-size:clamp(3.1rem,8vw,4.4rem);margin:22px 0 6px}
+.offer .price small{margin-top:7px;font-size:.78rem}
+.offer .micro{font-size:.84rem;line-height:1.45;margin-top:6px}
+.offer .btn{display:block;width:min(100%,380px);margin:16px auto 12px;padding:15px 26px;font-size:1.04rem;border-width:1.5px;box-shadow:0 12px 30px rgba(22,163,74,.38)}
+.offer>div.micro{margin-top:10px}
+.offer .guarantee{max-width:470px;margin-top:14px;padding:13px 15px;gap:12px;border-radius:15px}
+.offer .guarantee .seal{width:48px;height:48px;flex-basis:48px}
+.offer .guarantee p{font-size:.86rem;line-height:1.45}
+@media(max-width:640px){#oferta{padding:44px 0}.offer{padding:26px 18px 22px;border-radius:22px}.offer .bonus-grid{grid-template-columns:1fr 1fr}.offer .btn{width:100%;padding:15px 18px;font-size:1rem}}
+@media(max-width:460px){.offer .bonus-grid{grid-template-columns:1fr}.offer .guarantee{flex-direction:row;text-align:left}}
+</style>
+
+<style id="layout-centralizado">
+/* Layout centralizado: seções, textos, cards, carrosséis e botões */
+body{text-align:center}
+header .wrap{display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap;text-align:center}
+main,section,.hero,footer{text-align:center}
+.wrap{margin-left:auto;margin-right:auto}
+h1,h2,h3,h4,p,.lead,.micro,figcaption{margin-left:auto;margin-right:auto;text-align:center;text-wrap:balance}
+h2{max-width:960px}
+.lead{max-width:900px}
+section .wrap{display:flex;flex-direction:column;align-items:center}
+section .wrap>*{max-width:100%}
+.grid,.bonus-grid,.gallery{justify-content:center;justify-items:center;margin-left:auto;margin-right:auto;width:100%}
+.card,.step,.bonus{text-align:center;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:flex-start}
+.card p,.step p,.bonus p{text-align:center}
+.tag{align-self:center;margin-left:auto;margin-right:auto}
+ul,ol{margin-left:auto;margin-right:auto;text-align:center;list-style-position:inside;padding-left:0;max-width:820px}
+li{text-align:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;margin-left:auto;margin-right:auto;text-align:center}
+.cta-band,.offer,.guarantee,.value-stack,.warn,details{margin-left:auto;margin-right:auto;text-align:center}
+.cta-band{display:flex;flex-direction:column;align-items:center}
+.feature{justify-items:center;align-items:center;text-align:center;margin-left:auto;margin-right:auto;width:100%}
+.feature>div{display:flex;flex-direction:column;align-items:center;text-align:center}
+.feature figure,.dts-hero,.vsl-hero,.vsl,figure{margin-left:auto;margin-right:auto;text-align:center}
+.feature img,img.shot,.gallery img{display:block;margin-left:auto;margin-right:auto}
+.carousel{margin-left:auto;margin-right:auto;width:100%;text-align:center}
+.carousel .viewport{margin-left:auto;margin-right:auto}
+.carousel figcaption,.car-count,.car-hint{text-align:center}
+.car-dots{display:flex;justify-content:center;align-items:center;margin-left:auto;margin-right:auto}
+.trust-row{justify-content:center}
+.offer{display:flex;flex-direction:column;align-items:center;text-align:center}
+.offer .bonus,.offer .guarantee{text-align:center;align-items:center;justify-content:center}
+.offer .value-stack div{justify-content:center;text-align:center;flex-wrap:wrap}
+.guarantee{justify-content:center}
+details{width:min(100%,900px)}
+summary{text-align:center;list-style-position:inside}
+details p{text-align:center}
+footer .wrap,footer nav{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px}
+@media(max-width:820px){.feature,.feature.rev{justify-items:center;text-align:center}.feature.rev figure{margin-left:auto;margin-right:auto}}
+@media(max-width:640px){header .wrap{gap:12px}.btn{margin-left:auto;margin-right:auto}.grid,.bonus-grid,.gallery{justify-items:center}.card,.step,.bonus,details{width:100%}.offer .bonus-grid{justify-items:center}.guarantee{flex-direction:column;text-align:center}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Preciso pagar o TradingView para usar?", "acceptedAnswer": {"@type": "Answer", "text": "Você precisa de uma conta no TradingView para instalar o indicador. O plano gratuito já permite usar indicadores personalizados; planos pagos liberam mais indicadores e alertas ao mesmo tempo."}}, {"@type": "Question", "name": "O que é o MA Z-Score?", "acceptedAnswer": {"@type": "Answer", "text": "É o oscilador na parte inferior do gráfico. Ele mede o quanto o preço está afastado da sua média: nos extremos, o preço está esticado e o risco de reversão à média cresce; no centro, está em equilíbrio. Ele funciona como contexto para as zonas e a estrutura — não como sinal isolado."}}, {"@type": "Question", "name": "A caixa com entrada, stop e alvo aparece sozinha?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Quando a confluência dos módulos acontece, o indicador desenha a caixa da operação com entrada, stop loss (SL) e take profit (TP), e marca TP ATINGIDO quando o alvo é alcançado. O sinal é uma leitura do gráfico, não garantia de lucro: a decisão de operar e a gestão de risco são sempre suas."}}, {"@type": "Question", "name": "Sou obrigado a ativar todas as camadas?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Cada módulo pode ser ligado e desligado nas configurações. A recomendação é começar com zonas, Blocos onde o institucional se posicionou, estrutura e MA Z-Score, e adicionar FVG e PDH/PDL conforme você ganha intimidade com a leitura."}}, {"@type": "Question", "name": "Serve para quais ativos e timeframes?", "acceptedAnswer": {"@type": "Answer", "text": "Funciona em todos os ativos e mercados — cripto, ouro, ações, índices, forex e futuros — e em todos os timeframes, do scalping ao swing. As demonstrações desta página usam cripto e ouro como exemplo."}}, {"@type": "Question", "name": "O indicador repinta?", "acceptedAnswer": {"@type": "Answer", "text": "Como em qualquer indicador, leituras da vela ainda aberta podem mudar até ela fechar, e marcações de estrutura são confirmadas alguns candles depois do ponto. Zonas e estruturas de velas já fechadas permanecem como referência no gráfico."}}, {"@type": "Question", "name": "Preciso saber programar?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Você baixa o arquivo do indicador e segue o guia de instalação passo a passo na página de entrega: abrir o Editor Pine, colar e adicionar ao gráfico."}}, {"@type": "Question", "name": "Como recebo o acesso depois de comprar?", "acceptedAnswer": {"@type": "Answer", "text": "Logo após o pagamento no Pix, você é redirecionado para a página de entrega, onde baixa o arquivo do indicador e vê o passo a passo de instalação."}}, {"@type": "Question", "name": "E se eu não gostar?", "acceptedAnswer": {"@type": "Answer", "text": "Você tem 7 dias de garantia. Pedindo o reembolso dentro do prazo, devolvemos o valor integral."}}, {"@type": "Question", "name": "Tem mensalidade ou renovação depois?", "acceptedAnswer": {"@type": "Answer", "text": "Não. O pagamento é único, de R$ 197 no Pix, com acesso vitalício ao indicador e às atualizações incluídas. Não há mensalidade para continuar usando."}}, {"@type": "Question", "name": "Qual a diferença para ferramentas gratuitas?", "acceptedAnswer": {"@type": "Answer", "text": "Porque aqui os módulos foram reunidos para trabalhar em confluência num gráfico só — zonas com delta, Blocos onde o institucional se posicionou, BOS/CHoCH, FVG, PDH/PDL, MA Z-Score, W-X-Y e sinais com entrada, SL e TP — com configurações recomendadas, guia de instalação e suporte por e-mail. E você testa com 7 dias de garantia."}}, {"@type": "Question", "name": "Do pagamento à primeira leitura a garantia de 7 dias?", "acceptedAnswer": {"@type": "Answer", "text": "Você compra, instala e avalia no seu gráfico. Se dentro de 7 dias entender que não é para você, peça o reembolso pelo e-mail de suporte dentro do prazo e devolvemos o valor integral."}}, {"@type": "Question", "name": "A forma de pagamento é só Pix?", "acceptedAnswer": {"@type": "Answer", "text": "Sim, o checkout é no Pix, em pagamento único. Logo após a confirmação, você é redirecionado para a página de entrega para baixar o arquivo."}}]}</script>
+<style id="rodape-profissional">
+/* Rodapé profissional compacto: logo, links em linha, contato e aviso */
+footer.site-footer{padding:34px 0 38px;background:linear-gradient(180deg,#f7fafd,#fff);border-top:1px solid #dbe7f3;color:#5b6b82;font-size:.92rem;text-align:center}
+footer.site-footer .footer-inner{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center}
+footer.site-footer .footer-brand{display:flex;flex-direction:column;align-items:center;gap:6px}
+footer.site-footer .footer-logo{display:block;width:min(210px,58vw);height:auto;border-radius:12px}
+footer.site-footer .footer-tagline{margin:0;color:#0a1f3d;font-size:.86rem;font-weight:800;letter-spacing:.02em}
+footer.site-footer .footer-tagline span{color:#0a5fc0}
+footer.site-footer nav.footer-links{display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin:2px 0 0;line-height:1}
+footer.site-footer .footer-links a{display:inline-flex;align-items:center;gap:7px;padding:8px 13px;border:1px solid #d7e5f2;border-radius:999px;background:#fff;color:#0a1f3d;font-size:.88rem;font-weight:800;line-height:1;text-decoration:none;box-shadow:0 4px 14px rgba(10,31,61,.06);transition:transform .2s,border-color .2s,color .2s,box-shadow .2s}
+footer.site-footer .footer-links a:hover{transform:translateY(-1px);border-color:#16a34a;color:#0a5fc0;text-decoration:none;box-shadow:0 8px 20px rgba(10,31,61,.10)}
+footer.site-footer .footer-links svg{width:17px;height:17px;flex:0 0 17px;fill:currentColor}
+footer.site-footer .footer-contact{margin:0;color:#5b6b82;font-size:.9rem}
+footer.site-footer .footer-contact a{color:#0a5fc0;font-weight:800;text-decoration:none}
+footer.site-footer .footer-contact a:hover{text-decoration:underline}
+footer.site-footer .footer-note{max-width:780px;margin:0;color:#7a8aa0;font-size:.78rem;line-height:1.55;text-wrap:balance}
+@media(max-width:640px){footer.site-footer{padding:28px 0 96px}footer.site-footer .footer-inner{gap:12px}footer.site-footer nav.footer-links{gap:7px}footer.site-footer .footer-links a{padding:8px 11px;font-size:.84rem}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#oferta">Pular para a oferta</a>
+<header><div class="wrap"><div class="logo">TRADING <span>SMC PRO</span></div><a class="btn small" data-cta="header" href="https://pay.abacash.com/checkout/trading-smc-pro">Quero acesso</a></div></header>
+
+<main id="conteudo">
+<div class="hero"><div class="wrap">
+<div class="badge">Indicador completo para <b>TradingView</b> · Todos os ativos e mercados · Todos os timeframes</div>
+<h1>O mapa institucional <em>desenhado na sua tela</em></h1>
+<p>Em vez de alternar entre várias ferramentas, o <strong>TRADING SMC PRO</strong> concentra zonas com delta, blocos institucionais, estrutura, desequilíbrios, extremos do dia anterior e medidor de esticamento no TradingView, com <strong>caixa visual de entrada, stop e alvo</strong>.</p>
+<a class="btn" data-cta="hero" data-visual-test="hero-cta-v2" href="https://pay.abacash.com/checkout/trading-smc-pro">Quero acesso ao indicador</a><div class="hero-price"><b>R$ 197</b><span>pagamento único no Pix · acesso vitalício · sem mensalidade</span></div>
+<div class="micro">Acesso vitalício · Pagamento único no Pix · Download imediato após a compra · Garantia de 7 dias</div>
+<div class="trust-row" aria-label="Selos de confiança"><span><b>Pix</b> pagamento único</span><span><b>7 dias</b> de garantia</span><span><b>Download</b> imediato</span><span><b>Suporte</b> por e-mail</span></div>
+<figure class="dts-hero"><img src="img/btc-5m.jpg" alt="Gráfico real do indicador DTS TRADING SMC PRO no BTC 5m com zonas de oferta e demanda, estrutura BOS CHoCH, FVG e sinais de entrada stop loss e take profit" width="1600" height="900" fetchpriority="high"><figcaption>Gráfico real do indicador: zonas, estrutura e leitura no BTC 5m.</figcaption></figure>
+<figure class="vsl-hero"><div class="vsl-frame">
+<video id="vslVideo" autoplay muted playsinline preload="metadata" poster="video/poster.jpg" width="1920" height="1080">
+<source src="video/vsl.mp4" type="video/mp4">
+</video>
+<button class="vsl-sound" id="vslSound" aria-label="Assistir à apresentação com som">
+<span class="play">▶</span>
+<span class="label">Assista à apresentação completa</span>
+<span class="sub">🔊 Toque para ativar o som · 2 minutos</span>
+</button></div>
+<figcaption>Módulos, sinais automáticos com entrada/SL/TP, configurações e provas — tudo em 2 minutos.</figcaption>
+</figure>
+<script>
+(function(){var v=document.getElementById('vslVideo'),b=document.getElementById('vslSound');
+b.addEventListener('click',function(){v.muted=false;v.controls=true;v.currentTime=0;v.play();b.style.display='none';});
+v.addEventListener('ended',function(){b.style.display='flex';});})();
+</script>
+</div></div>
+
+<section><div class="wrap">
+<h2>Cansou de marcar cada nível manualmente?</h2>
+<p class="lead">Desenhar níveis consome tempo, a virada costuma ficar óbvia tarde demais e ferramentas isoladas podem apontar para lados opostos. Aqui, a leitura fica reunida para decidir com contexto.</p>
+<div class="cta-band"><h3>Automatize a leitura, preserve o critério</h3><p>Veja zonas, estrutura e sinais automáticos direto no seu TradingView — e teste por 7 dias com garantia.</p><a class="btn" data-cta="dor" href="https://pay.abacash.com/checkout/trading-smc-pro">Quero ver no meu gráfico</a><div class="micro">R$ 197 no Pix · acesso vitalício · garantia de 7 dias · download imediato</div></div></div></section>
+
+<section><div class="wrap">
+<h2>Sete leituras que trabalham <em>em conjunto</em></h2>
+<p class="lead">Ative apenas as camadas úteis para o seu método e ajuste cada leitura nas configurações.</p>
+<div class="grid">
+<div class="card"><span class="tag">Módulo 1</span><h3>Regiões de reação com força medida</h3><p>Cada área de oferta ou demanda exibe delta e percentual, deixando claro qual lado defendeu a região e se ela já foi revisitada ou mitigada.</p></div>
+<div class="card"><span class="tag">Módulo 2</span><h3>Blocos onde o institucional se posicionou</h3><p>O sistema localiza a vela anterior ao deslocamento que rompeu a estrutura, marcando onde grandes participantes podem defender preço novamente. Bloco dentro de zona, acompanhado de FVG, reforça a leitura.</p></div>
+<div class="card"><span class="tag">Módulo 3</span><h3>Direção e virada: BOS e CHoCH</h3><p>BOS, CHoCH, topos/fundos iguais, IDM e sequência HH/HL/LH/LL aparecem com intensidade, facilitando distinguir continuidade de possível reversão.</p></div>
+<div class="card"><span class="tag">Módulo 4</span><h3>Desequilíbrios que atraem retorno</h3><p>Fair Value Gaps são destacados com delta e força para você acompanhar possíveis retornos antes da continuação.</p></div>
+<div class="card"><span class="tag">Módulo 5</span><h3>Extremos de ontem sob vigilância</h3><p>Máxima e mínima anteriores ficam visíveis; se forem varridas e rejeitadas, a caixa operacional pode ser desenhada.</p></div>
+<div class="card"><span class="tag">Módulo 6</span><h3>Z-Score: preço esticado ou em equilíbrio?</h3><p>O painel inferior compara preço e média: extremos pedem cautela com perseguição, enquanto a região central sugere equilíbrio.</p></div>
+<div class="card"><span class="tag">Módulo 7</span><h3>Correção W-X-Y identificada</h3><p>A correção em três movimentos é mapeada com proporções para separar pausa temporária de mudança maior.</p></div>
+<div class="card"><span class="tag">Sinais automáticos</span><h3>Plano visual: entrada, proteção e objetivo</h3><p>Ao alinhar fatores, surge uma caixa com <strong>entrada</strong>, <strong>stop</strong> e <strong>objetivo</strong>, incluindo marcação de alvo alcançado — risco visível antes da decisão.</p></div>
+<div class="card"><span class="tag">Alertas</span><h3>Avisos quando algo importante acontece</h3><p>Crie avisos para rompimentos, retorno a zonas e varredura de extremos sem monitorar a tela o tempo todo.</p></div>
+</div>
+<figure><img class="shot" loading="lazy" decoding="async" src="img/eth-15m.jpg" srcset="img/eth-15m-800.webp 800w, img/eth-15m-1200.webp 1200w, img/eth-15m-1825.webp 1825w, img/eth-15m-2400.webp 2400w" sizes="(max-width: 640px) 92vw, 1116px" width="1825" height="844" alt="TRADING SMC PRO no ETH 15m mostrando BOS, CHoCH, zonas e MA Z-Score">
+<figcaption>ETH 15m: estrutura, zonas e o MA Z-Score no painel inferior, numa leitura só.</figcaption></figure><div class="cta-band"><h3>Uma tela limpa, sete perspectivas</h3><p>Menos poluição visual, mais clareza para executar seu plano.</p><a class="btn" data-cta="modulos" href="https://pay.abacash.com/checkout/trading-smc-pro">Quero acesso vitalício</a><div class="micro">R$ 197 no Pix · acesso vitalício · garantia de 7 dias · download imediato</div></div></div></section>
+
+<section><div class="wrap">
+<h2>Decisão boa nasce do <em>cruzamento de sinais</em></h2>
+<p class="lead">Sinal sozinho engana. A proposta é esperar várias evidências convergirem antes de considerar uma entrada:</p>
+<div class="two">
+<div class="card"><h3>Quando os fatores favorecem compra</h3><ul class="check">
+<li>Preço chega numa <strong>zona de demanda</strong> com delta comprador forte, sobre um <strong>Order Block</strong> com <strong>FVG</strong> aberto</li>
+<li>A <strong>mínima do dia anterior (PDL)</strong> foi varrida e o preço voltou para dentro</li>
+<li>O <strong>MA Z-Score</strong> está no extremo inferior: preço esticado para baixo</li>
+<li>Surge <strong>CHoCH</strong> de alta, marcando a mudança de caráter</li>
+</ul><p>Região, liquidez, estrutura e esticamento contando a mesma história.</p></div>
+<div class="card"><h3>Quando os fatores favorecem venda</h3><ul class="check">
+<li>Preço testa uma <strong>zona de oferta</strong> com delta vendedor dominante</li>
+<li>A <strong>máxima do dia anterior (PDH)</strong> foi varrida e rejeitada</li>
+<li>O <strong>MA Z-Score</strong> está no extremo superior: preço esticado para cima</li>
+<li>Um <strong>FVG</strong> de baixa fica aberto acima, como ímã de retorno</li>
+<li><strong>BOS/CHoCH</strong> de baixa confirma a perda da estrutura compradora</li>
+</ul><p>Comece simples e acrescente camadas conforme dominar a leitura.</p></div>
+</div><div class="cta-band"><h3>Contexto antes do clique</h3><p>Entrada, SL e TP desenhados quando os módulos apontam para o mesmo lado.</p><a class="btn" data-cta="confluencia" href="https://pay.abacash.com/checkout/trading-smc-pro">Garantir meu acesso</a><div class="micro">R$ 197 no Pix · acesso vitalício · garantia de 7 dias · download imediato</div></div></div></section>
+
+<section><div class="wrap">
+<h2>Veja a ferramenta em ação</h2>
+<p class="lead">Exemplos de funcionamento em ativos e períodos variados. Não são promessa de ganho; toda operação envolve risco.</p>
+<div class="carousel" data-carousel aria-label="Carrossel de gráficos do indicador SMC">
+<div class="viewport"><div class="track">
+<figure class="slide"><img src="img/carrossel/10_BTC_5m.jpg" srcset="img/carrossel/10_BTC_5m-800.webp 800w, img/carrossel/10_BTC_5m-1200.webp 1200w, img/carrossel/10_BTC_5m-1600.webp 1600w, img/carrossel/10_BTC_5m-2400.webp 2400w" sizes="(max-width: 640px) 92vw, 1116px" width="1600" height="739" alt="Indicador SMC TRADING SMC PRO no gráfico BTC 5m: zonas de oferta e demanda e alvo no Bitcoin" loading="lazy" decoding="async"><figcaption>BTC 5m <span>— zonas de oferta e demanda e alvo no Bitcoin</span></figcaption></figure>
+<figure class="slide"><img src="img/carrossel/01_ETH_15m.jpg" srcset="img/carrossel/01_ETH_15m-800.webp 800w, img/carrossel/01_ETH_15m-1200.webp 1200w, img/carrossel/01_ETH_15m-1600.webp 1600w, img/carrossel/01_ETH_15m-2400.webp 2400w" sizes="(max-width: 640px) 92vw, 1116px" width="1600" height="739" alt="Indicador SMC TRADING SMC PRO no gráfico ETH 15m: estrutura BOS/CHoCH e zonas no Ethereum" loading="lazy" decoding="async"><figcaption>ETH 15m <span>— estrutura BOS/CHoCH e zonas no Ethereum</span></figcaption></figure>
+<figure class="slide"><img src="img/carrossel/02_XAU_1h.jpg" srcset="img/carrossel/02_XAU_1h-800.webp 800w, img/carrossel/02_XAU_1h-1200.webp 1200w, img/carrossel/02_XAU_1h-1600.webp 1600w, img/carrossel/02_XAU_1h-2400.webp 2400w" sizes="(max-width: 640px) 92vw, 1116px" width="1600" height="739" alt="Indicador SMC TRADING SMC PRO no gráfico Ouro (XAU) 1h: oferta e demanda no gráfico do ouro" loading="lazy" decoding="async"><figcaption>Ouro (XAU) 1h <span>— oferta e demanda no gráfico do ouro</span></figcaption></figure>
+<figure class="slide"><img src="img/carrossel/13_UNI_5m.jpg" srcset="img/carrossel/13_UNI_5m-800.webp 800w, img/carrossel/13_UNI_5m-1200.webp 1200w, img/carrossel/13_UNI_5m-1600.webp 1600w, img/carrossel/13_UNI_5m-2400.webp 2400w" sizes="(max-width: 640px) 92vw, 1116px" width="1600" height="739" alt="Indicador SMC TRADING SMC PRO no gráfico UNI 5m: confluência SMC em altcoin" loading="lazy" decoding="async"><figcaption>UNI 5m <span>— confluência SMC em altcoin</span></figcaption></figure>
+<figure class="slide"><img src="img/carrossel/15_BNB_5m.jpg" srcset="img/carrossel/15_BNB_5m-800.webp 800w, img/carrossel/15_BNB_5m-1200.webp 1200w, img/carrossel/15_BNB_5m-1600.webp 1600w, img/carrossel/15_BNB_5m-2400.webp 2400w" sizes="(max-width: 640px) 92vw, 1116px" width="1600" height="739" alt="Indicador SMC TRADING SMC PRO no gráfico BNB 5m: zonas e estrutura na BNB" loading="lazy" decoding="async"><figcaption>BNB 5m <span>— zonas e estrutura na BNB</span></figcaption></figure>
+<figure class="slide"><img src="img/carrossel/11_ETH_5m.jpg" srcset="img/carrossel/11_ETH_5m-800.webp 800w, img/carrossel/11_ETH_5m-1200.webp 1200w, img/carrossel/11_ETH_5m-1600.webp 1600w, img/carrossel/11_ETH_5m-2400.webp 2400w" sizes="(max-width: 640px) 92vw, 1116px" width="1600" height="739" alt="Indicador SMC TRADING SMC PRO no gráfico ETH 5m: scalping com leitura de estrutura" loading="lazy" decoding="async"><figcaption>ETH 5m <span>— scalping com leitura de estrutura</span></figcaption></figure>
+<figure class="slide"><img src="img/carrossel/12_XRP_5m.jpg" srcset="img/carrossel/12_XRP_5m-800.webp 800w, img/carrossel/12_XRP_5m-1200.webp 1200w, img/carrossel/12_XRP_5m-1600.webp 1600w, img/carrossel/12_XRP_5m-2400.webp 2400w" sizes="(max-width: 640px) 92vw, 1116px" width="1600" height="739" alt="Indicador SMC TRADING SMC PRO no gráfico XRP 5m: FVG e zonas de reação" loading="lazy" decoding="async"><figcaption>XRP 5m <span>— FVG e zonas de reação</span></figcaption></figure>
+<figure class="slide"><img src="img/carrossel/16_AAVE_5m.jpg" srcset="img/carrossel/16_AAVE_5m-800.webp 800w, img/carrossel/16_AAVE_5m-1200.webp 1200w, img/carrossel/16_AAVE_5m-1600.webp 1600w, img/carrossel/16_AAVE_5m-2400.webp 2400w" sizes="(max-width: 640px) 92vw, 1116px" width="1600" height="739" alt="Indicador SMC TRADING SMC PRO no gráfico AAVE 5m: delta nas zonas de oferta e demanda" loading="lazy" decoding="async"><figcaption>AAVE 5m <span>— delta nas zonas de oferta e demanda</span></figcaption></figure>
+<figure class="slide"><img src="img/carrossel/14_BTCD_5m.jpg" srcset="img/carrossel/14_BTCD_5m-800.webp 800w, img/carrossel/14_BTCD_5m-1200.webp 1200w, img/carrossel/14_BTCD_5m-1600.webp 1600w, img/carrossel/14_BTCD_5m-2400.webp 2400w" sizes="(max-width: 640px) 92vw, 1116px" width="1600" height="739" alt="Indicador SMC TRADING SMC PRO no gráfico BTCD 5m: dominância do Bitcoin com SMC" loading="lazy" decoding="async"><figcaption>BTCD 5m <span>— dominância do Bitcoin com SMC</span></figcaption></figure>
+<figure class="slide"><img src="img/carrossel/04_ETH_15m_b.jpg" srcset="img/carrossel/04_ETH_15m_b-800.webp 800w, img/carrossel/04_ETH_15m_b-1200.webp 1200w, img/carrossel/04_ETH_15m_b-1548.webp 1548w, img/carrossel/04_ETH_15m_b-2322.webp 2322w" sizes="(max-width: 640px) 92vw, 1116px" width="1548" height="844" alt="Indicador SMC TRADING SMC PRO no gráfico ETH 15m: segunda leitura de estrutura no Ethereum" loading="lazy" decoding="async"><figcaption>ETH 15m <span>— segunda leitura de estrutura no Ethereum</span></figcaption></figure>
+<figure class="slide"><img src="img/carrossel/05_UNI_15m.jpg" srcset="img/carrossel/05_UNI_15m-800.webp 800w, img/carrossel/05_UNI_15m-1200.webp 1200w, img/carrossel/05_UNI_15m-1600.webp 1600w, img/carrossel/05_UNI_15m-2400.webp 2400w" sizes="(max-width: 640px) 92vw, 1116px" width="1600" height="739" alt="Indicador SMC TRADING SMC PRO no gráfico UNI 15m: day trade com confluência" loading="lazy" decoding="async"><figcaption>UNI 15m <span>— day trade com confluência</span></figcaption></figure>
+<figure class="slide"><img src="img/carrossel/06_TOTAL3_15m.jpg" srcset="img/carrossel/06_TOTAL3_15m-800.webp 800w, img/carrossel/06_TOTAL3_15m-1200.webp 1200w, img/carrossel/06_TOTAL3_15m-1600.webp 1600w, img/carrossel/06_TOTAL3_15m-2400.webp 2400w" sizes="(max-width: 640px) 92vw, 1116px" width="1600" height="739" alt="Indicador SMC TRADING SMC PRO no gráfico TOTAL3 15m: capitalização das altcoins" loading="lazy" decoding="async"><figcaption>TOTAL3 15m <span>— capitalização das altcoins</span></figcaption></figure>
+<figure class="slide"><img src="img/carrossel/07_SUI_15m.jpg" srcset="img/carrossel/07_SUI_15m-800.webp 800w, img/carrossel/07_SUI_15m-1200.webp 1200w, img/carrossel/07_SUI_15m-1600.webp 1600w, img/carrossel/07_SUI_15m-2400.webp 2400w" sizes="(max-width: 640px) 92vw, 1116px" width="1600" height="739" alt="Indicador SMC TRADING SMC PRO no gráfico SUI 15m: zonas e liquidez na SUI" loading="lazy" decoding="async"><figcaption>SUI 15m <span>— zonas e liquidez na SUI</span></figcaption></figure>
+<figure class="slide"><img src="img/carrossel/08_BTCD_15m.jpg" srcset="img/carrossel/08_BTCD_15m-800.webp 800w, img/carrossel/08_BTCD_15m-1200.webp 1200w, img/carrossel/08_BTCD_15m-1600.webp 1600w, img/carrossel/08_BTCD_15m-2400.webp 2400w" sizes="(max-width: 640px) 92vw, 1116px" width="1600" height="739" alt="Indicador SMC TRADING SMC PRO no gráfico BTCD 15m: estrutura na dominância do BTC" loading="lazy" decoding="async"><figcaption>BTCD 15m <span>— estrutura na dominância do BTC</span></figcaption></figure>
+<figure class="slide"><img src="img/carrossel/09_AAVE_15m.jpg" srcset="img/carrossel/09_AAVE_15m-800.webp 800w, img/carrossel/09_AAVE_15m-1200.webp 1200w, img/carrossel/09_AAVE_15m-1600.webp 1600w, img/carrossel/09_AAVE_15m-2400.webp 2400w" sizes="(max-width: 640px) 92vw, 1116px" width="1600" height="739" alt="Indicador SMC TRADING SMC PRO no gráfico AAVE 15m: oferta, demanda e MA Z-Score" loading="lazy" decoding="async"><figcaption>AAVE 15m <span>— oferta, demanda e MA Z-Score</span></figcaption></figure>
+<figure class="slide"><img src="img/carrossel/03_DOT_1h.jpg" srcset="img/carrossel/03_DOT_1h-800.webp 800w, img/carrossel/03_DOT_1h-1200.webp 1200w, img/carrossel/03_DOT_1h-1600.webp 1600w, img/carrossel/03_DOT_1h-2400.webp 2400w" sizes="(max-width: 640px) 92vw, 1116px" width="1600" height="739" alt="Indicador SMC TRADING SMC PRO no gráfico DOT 1h: leitura SMC em tempo gráfico maior" loading="lazy" decoding="async"><figcaption>DOT 1h <span>— leitura SMC em tempo gráfico maior</span></figcaption></figure>
+<figure class="slide"><img src="img/carrossel/17_TOTAL3_1h.jpg" srcset="img/carrossel/17_TOTAL3_1h-800.webp 800w, img/carrossel/17_TOTAL3_1h-1200.webp 1200w, img/carrossel/17_TOTAL3_1h-1600.webp 1600w, img/carrossel/17_TOTAL3_1h-2400.webp 2400w" sizes="(max-width: 640px) 92vw, 1116px" width="1600" height="742" alt="Indicador SMC TRADING SMC PRO no gráfico TOTAL3 1h: capitalização das altcoins rejeitando oferta, TP atingido" loading="lazy" decoding="async"><figcaption>TOTAL3 1h <span>— capitalização das altcoins rejeitando oferta, TP atingido</span></figcaption></figure>
+<figure class="slide"><img src="img/carrossel/17_UNI_1h.jpg" srcset="img/carrossel/17_UNI_1h-800.webp 800w, img/carrossel/17_UNI_1h-1200.webp 1200w, img/carrossel/17_UNI_1h-1600.webp 1600w, img/carrossel/17_UNI_1h-2400.webp 2400w" sizes="(max-width: 640px) 92vw, 1116px" width="1600" height="742" alt="Indicador SMC TRADING SMC PRO no gráfico UNI 1h: TP atingido na alta e rejeição na oferta" loading="lazy" decoding="async"><figcaption>UNI 1h <span>— TP atingido na alta e rejeição na oferta</span></figcaption></figure>
+<figure class="slide"><img src="img/carrossel/17_SOL_1h.jpg" srcset="img/carrossel/17_SOL_1h-800.webp 800w, img/carrossel/17_SOL_1h-1200.webp 1200w, img/carrossel/17_SOL_1h-1548.webp 1548w, img/carrossel/17_SOL_1h-2322.webp 2322w" sizes="(max-width: 640px) 92vw, 1116px" width="1548" height="846" alt="Indicador SMC TRADING SMC PRO no gráfico SOL 1h: rejeição na oferta e TP atingido na queda" loading="lazy" decoding="async"><figcaption>SOL 1h <span>— rejeição na oferta e TP atingido na queda</span></figcaption></figure>
+<figure class="slide"><img src="img/carrossel/17_NEAR_1h.jpg" srcset="img/carrossel/17_NEAR_1h-800.webp 800w, img/carrossel/17_NEAR_1h-1200.webp 1200w, img/carrossel/17_NEAR_1h-1600.webp 1600w, img/carrossel/17_NEAR_1h-2400.webp 2400w" sizes="(max-width: 640px) 92vw, 1116px" width="1600" height="742" alt="Indicador SMC TRADING SMC PRO no gráfico NEAR 1h: queda até a zona de demanda e FVG" loading="lazy" decoding="async"><figcaption>NEAR 1h <span>— queda até a zona de demanda e FVG</span></figcaption></figure>
+<figure class="slide"><img src="img/carrossel/17_GALA_1h.jpg" srcset="img/carrossel/17_GALA_1h-800.webp 800w, img/carrossel/17_GALA_1h-1200.webp 1200w, img/carrossel/17_GALA_1h-1600.webp 1600w, img/carrossel/17_GALA_1h-2400.webp 2400w" sizes="(max-width: 640px) 92vw, 1116px" width="1600" height="742" alt="Indicador SMC TRADING SMC PRO no gráfico GALA 1h: estrutura, oferta e demanda em altcoin" loading="lazy" decoding="async"><figcaption>GALA 1h <span>— estrutura, oferta e demanda em altcoin</span></figcaption></figure>
+<figure class="slide"><img src="img/carrossel/17_BNB_1h.jpg" srcset="img/carrossel/17_BNB_1h-800.webp 800w, img/carrossel/17_BNB_1h-1200.webp 1200w, img/carrossel/17_BNB_1h-1600.webp 1600w, img/carrossel/17_BNB_1h-2400.webp 2400w" sizes="(max-width: 640px) 92vw, 1116px" width="1600" height="742" alt="Indicador SMC TRADING SMC PRO no gráfico BNB 1h: CHoCH e TP atingido após rejeitar oferta" loading="lazy" decoding="async"><figcaption>BNB 1h <span>— CHoCH e TP atingido após rejeitar oferta</span></figcaption></figure>
+</div></div>
+<button class="car-btn car-prev" aria-label="Imagem anterior">‹</button>
+<button class="car-btn car-next" aria-label="Próxima imagem">›</button>
+<div class="car-dots"></div>
+<div class="car-count"></div>
+<div class="car-hint"><span class="pill">📊 Gráficos do indicador — <b>passe pro lado</b>, tem mais imagens <span class="arrow">→</span></span></div>
+</div>
+</div></section>
+
+
+
+<section><div class="wrap">
+<h2>Exemplos reais, <em>sem maquiagem</em></h2>
+<p class="lead">São capturas da ferramenta aplicada a gráficos reais, como ela aparece após a instalação.</p>
+
+<div class="feature">
+<figure><img class="shot" src="img/carrossel/13_UNI_5m.jpg" srcset="img/carrossel/13_UNI_5m-800.webp 800w, img/carrossel/13_UNI_5m-1200.webp 1200w, img/carrossel/13_UNI_5m-1600.webp 1600w, img/carrossel/13_UNI_5m-2400.webp 2400w" sizes="(max-width: 820px) 92vw, 620px" width="1600" height="739" alt="Regiões de reação com força medida do indicador SMC no gráfico UNI 5m" loading="lazy" decoding="async"><figcaption>UNI 5m — zonas de oferta e demanda com delta e percentual</figcaption></figure>
+<div><h3>Quem defendeu cada região?</h3><p>Cada zona de oferta e demanda vem com o delta (Δ) e o percentual escritos no gráfico. Você não vê só <strong>onde</strong> o preço pode reagir: vê <strong>com quanta força</strong> compradores e vendedores defenderam aquela região. Zona testada, zona mitigada e zona virgem têm leitura diferente — e o indicador deixa isso claro sem você precisar adivinhar.</p></div>
+</div>
+
+<div class="feature rev">
+<div><h3>Tendência, virada e liquidez no mesmo mapa</h3><p>Quebra de estrutura (BOS) confirma a tendência; mudança de caráter (CHoCH) avisa a virada. Os multiplicadores mostram a força de cada quebra, e os EQH/IDM marcam onde a liquidez está acumulada — o combustível que o preço costuma buscar antes do movimento de verdade.</p></div>
+<figure><img class="shot" src="img/carrossel/01_ETH_15m.jpg" srcset="img/carrossel/01_ETH_15m-800.webp 800w, img/carrossel/01_ETH_15m-1200.webp 1200w, img/carrossel/01_ETH_15m-1600.webp 1600w, img/carrossel/01_ETH_15m-2400.webp 2400w" sizes="(max-width: 820px) 92vw, 620px" width="1600" height="739" alt="Estrutura BOS e CHoCH com EQH e IDM no gráfico ETH 15m do TRADING SMC PRO" loading="lazy" decoding="async"><figcaption>ETH 15m — BOS, CHoCH, EQH e IDM marcados automaticamente</figcaption></figure>
+</div>
+
+<div class="feature">
+<figure><img class="shot" src="img/carrossel/10_BTC_5m.jpg" srcset="img/carrossel/10_BTC_5m-800.webp 800w, img/carrossel/10_BTC_5m-1200.webp 1200w, img/carrossel/10_BTC_5m-1600.webp 1600w, img/carrossel/10_BTC_5m-2400.webp 2400w" sizes="(max-width: 820px) 92vw, 620px" width="1600" height="739" alt="Máxima e mínima do dia anterior PDH PDL com alvo no gráfico BTC 5m" loading="lazy" decoding="async"><figcaption>BTC 5m — PDH/PDL, varredura de liquidez e alvo desenhado</figcaption></figure>
+<div><h3>Varredura dos extremos do dia anterior</h3><p>PDH e PDL são os dois níveis mais vigiados do dia. Quando o preço varre a máxima ou a mínima do dia anterior e volta, o módulo marca a operação com entrada, stop e alvo desenhados — a leitura clássica de varredura de liquidez, sem você traçar linha nenhuma.</p></div>
+</div>
+
+<div class="feature rev">
+<div><h3>Evite perseguir preço esticado</h3><p>O oscilador inferior mede o quanto o preço está esticado em relação à média. Nos extremos, o risco de reversão à média cresce; no centro, o preço está em equilíbrio. Cruzado com uma zona de demanda ou oferta, ele vira o filtro que separa entrada com contexto de entrada por impulso.</p></div>
+<figure><img class="shot" src="img/carrossel/02_XAU_1h.jpg" srcset="img/carrossel/02_XAU_1h-800.webp 800w, img/carrossel/02_XAU_1h-1200.webp 1200w, img/carrossel/02_XAU_1h-1600.webp 1600w, img/carrossel/02_XAU_1h-2400.webp 2400w" sizes="(max-width: 820px) 92vw, 620px" width="1600" height="739" alt="MA Z-Score no painel inferior do gráfico do ouro XAU 1h com zonas SMC" loading="lazy" decoding="async"><figcaption>Ouro (XAU) 1h — zonas e MA Z-Score no painel inferior</figcaption></figure>
+</div>
+
+
+<div class="feature rev">
+<div><h3>Retorno ao bloco institucional</h3><p>O Order Block marca a região onde as instituições montaram posição antes do movimento forte. Quando o preço volta para testar esse bloco, é ali que a defesa costuma aparecer. O indicador desenha os blocos automaticamente e mostra quais já foram mitigados, para você focar nos que ainda estão vivos.</p></div>
+<figure><img class="shot" src="img/carrossel/15_BNB_5m.jpg" srcset="img/carrossel/15_BNB_5m-800.webp 800w, img/carrossel/15_BNB_5m-1200.webp 1200w, img/carrossel/15_BNB_5m-1600.webp 1600w, img/carrossel/15_BNB_5m-2400.webp 2400w" sizes="(max-width: 820px) 92vw, 620px" width="1600" height="739" alt="Blocos onde o institucional se posicionou do indicador SMC no gráfico BNB 5m" loading="lazy" decoding="async"><figcaption>BNB 5m — Blocos onde o institucional se posicionou e zonas desenhados automaticamente</figcaption></figure>
+</div>
+
+<div class="feature">
+<figure><img class="shot" src="img/carrossel/12_XRP_5m.jpg" srcset="img/carrossel/12_XRP_5m-800.webp 800w, img/carrossel/12_XRP_5m-1200.webp 1200w, img/carrossel/12_XRP_5m-1600.webp 1600w, img/carrossel/12_XRP_5m-2400.webp 2400w" sizes="(max-width: 820px) 92vw, 620px" width="1600" height="739" alt="FVG Fair Value Gap com delta no gráfico XRP 5m do TRADING SMC PRO" loading="lazy" decoding="async"><figcaption>XRP 5m — FVG com delta e percentual no gráfico</figcaption></figure>
+<div><h3>O vazio que o mercado costuma revisitar</h3><p>Fair Value Gap é o desequilíbrio deixado por um movimento rápido demais: o mercado tende a voltar para preencher esse vazio antes de seguir. Os FVGs vêm com delta e percentual, e quando um FVG está dentro de um Order Block ou de uma zona, a região de reação fica muito mais precisa.</p></div>
+</div>
+
+
+<div class="feature">
+<figure><img class="shot" src="img/carrossel/05_UNI_15m.jpg" srcset="img/carrossel/05_UNI_15m-800.webp 800w, img/carrossel/05_UNI_15m-1200.webp 1200w, img/carrossel/05_UNI_15m-1600.webp 1600w, img/carrossel/05_UNI_15m-2400.webp 2400w" sizes="(max-width: 820px) 92vw, 620px" width="1600" height="739" alt="Sinal automático com entrada stop loss SL e take profit TP desenhados no gráfico UNI 15m" loading="lazy" decoding="async"><figcaption>UNI 15m — caixa da operação com entrada, SL e TP automáticos</figcaption></figure>
+<div><h3>Caixa operacional desenhada automaticamente</h3><p>É por isso que as caixas verde e vermelha aparecem nos gráficos: quando os módulos entram em confluência, o indicador marca a operação completa — onde entrar, onde fica o <strong>stop loss</strong> e onde fica o <strong>take profit</strong>. Quando o preço alcança o alvo, o selo <strong>TP ATINGIDO</strong> confirma no próprio gráfico. Você decide se opera, mas nunca mais entra sem saber o risco e o alvo da operação.</p></div>
+</div>
+
+<div class="feature">
+<figure><img class="shot" src="img/carrossel/06_TOTAL3_15m.jpg" srcset="img/carrossel/06_TOTAL3_15m-800.webp 800w, img/carrossel/06_TOTAL3_15m-1200.webp 1200w, img/carrossel/06_TOTAL3_15m-1600.webp 1600w, img/carrossel/06_TOTAL3_15m-2400.webp 2400w" sizes="(max-width: 820px) 92vw, 620px" width="1600" height="739" alt="Indicador SMC no TOTAL3 15m, capitalização das altcoins" loading="lazy" decoding="async"><figcaption>TOTAL3 15m — a mesma leitura na capitalização das altcoins</figcaption></figure>
+<div><h3>Do scalping ao swing, em qualquer mercado</h3><p>As demonstrações desta página usam BTC, ETH, altcoins, dominância do Bitcoin (BTCD), TOTAL3 e ouro — mas o indicador funciona em todos os ativos e mercados (cripto, ouro, ações, índices, forex e futuros) e em todos os timeframes. A leitura SMC é a mesma em qualquer gráfico do TradingView: quem manda é a liquidez, não o ativo.</p></div>
+</div>
+
+</div></section>
+
+<section id="provas"><div class="wrap">
+<h2>Registros de usuários da ferramenta</h2>
+<p class="lead">Material compartilhado por usuários. Desempenho anterior não assegura desempenho futuro e gestão de risco continua indispensável.</p>
+<div class="carousel provas" data-carousel aria-label="Carrossel de provas de resultados">
+<div class="viewport"><div class="track" id="provas-track">
+<figure class="slide"><img src="img/provas/03-btc.jpg" srcset="img/provas/03-btc-640.webp 640w, img/provas/03-btc-1024.webp 1024w, img/provas/03-btc-1314.webp 1314w, img/provas/03-btc-1920.webp 1920w" sizes="(max-width: 640px) 92vw, 1116px" width="1314" height="493" alt="Prova de resultado BTCUSDT Long: +270,75 USDT (25,39%) usando leitura SMC" loading="lazy" decoding="async"><figcaption>BTCUSDT Long <span>— +270,75 USDT (25,39%)</span></figcaption></figure>
+<figure class="slide"><img src="img/provas/04-eth.jpg" srcset="img/provas/04-eth-640.webp 640w, img/provas/04-eth-1024.webp 1024w, img/provas/04-eth-1318.webp 1318w, img/provas/04-eth-1920.webp 1920w" sizes="(max-width: 640px) 92vw, 1116px" width="1318" height="506" alt="Prova de resultado ETHUSDT Long: +424,20 USDT (76,17%) usando leitura SMC" loading="lazy" decoding="async"><figcaption>ETHUSDT Long <span>— +424,20 USDT (76,17%)</span></figcaption></figure>
+<figure class="slide"><img src="img/provas/10-xau-historico.jpg" srcset="img/provas/10-xau-historico-460.webp 460w, img/provas/10-xau-historico-920.webp 920w" sizes="(max-width: 640px) 92vw, 1116px" width="460" height="1000" alt="Prova de resultado XAUUSD (ouro) — histórico: Profit +449,12 USD usando leitura SMC" loading="lazy" decoding="async"><figcaption>XAUUSD (ouro) — histórico <span>— Profit +449,12 USD</span></figcaption></figure>
+<figure class="slide"><img src="img/provas/02-dot.jpg" srcset="img/provas/02-dot-640.webp 640w, img/provas/02-dot-1024.webp 1024w, img/provas/02-dot-1316.webp 1316w, img/provas/02-dot-1920.webp 1920w" sizes="(max-width: 640px) 92vw, 1116px" width="1316" height="504" alt="Prova de resultado DOTUSDT Long: +493,18 USDT (100,17%) usando leitura SMC" loading="lazy" decoding="async"><figcaption>DOTUSDT Long <span>— +493,18 USDT (100,17%)</span></figcaption></figure>
+<figure class="slide"><img src="img/provas/05-eth.jpg" srcset="img/provas/05-eth-640.webp 640w, img/provas/05-eth-1024.webp 1024w, img/provas/05-eth-1318.webp 1318w, img/provas/05-eth-1920.webp 1920w" sizes="(max-width: 640px) 92vw, 1116px" width="1318" height="560" alt="Prova de resultado ETHUSDT Long: +553,86 USDT (132,61%) usando leitura SMC" loading="lazy" decoding="async"><figcaption>ETHUSDT Long <span>— +553,86 USDT (132,61%)</span></figcaption></figure>
+<figure class="slide"><img src="img/provas/01-bnb.jpg" srcset="img/provas/01-bnb-640.webp 640w, img/provas/01-bnb-1024.webp 1024w, img/provas/01-bnb-1316.webp 1316w, img/provas/01-bnb-1920.webp 1920w" sizes="(max-width: 640px) 92vw, 1116px" width="1316" height="521" alt="Prova de resultado BNBUSDT Long: +1.479,59 USDT (51,49%) usando leitura SMC" loading="lazy" decoding="async"><figcaption>BNBUSDT Long <span>— +1.479,59 USDT (51,49%)</span></figcaption></figure>
+<figure class="slide"><img src="img/provas/09-xau-posicoes.jpg" srcset="img/provas/09-xau-posicoes-460.webp 460w, img/provas/09-xau-posicoes-920.webp 920w" sizes="(max-width: 640px) 92vw, 1116px" width="460" height="1000" alt="Prova de resultado XAUUSD (ouro) — posições abertas: 1.504,70 USD em posições usando leitura SMC" loading="lazy" decoding="async"><figcaption>XAUUSD (ouro) — posições abertas <span>— 1.504,70 USD em posições</span></figcaption></figure>
+<figure class="slide"><img src="img/provas/06-eth.jpg" srcset="img/provas/06-eth-640.webp 640w, img/provas/06-eth-1024.webp 1024w, img/provas/06-eth-1275.webp 1275w, img/provas/06-eth-1912.webp 1912w" sizes="(max-width: 640px) 92vw, 1116px" width="1275" height="665" alt="Prova de resultado ETHUSDT Perp: +20.263,71 USDT (ROI +50,18%) usando leitura SMC" loading="lazy" decoding="async"><figcaption>ETHUSDT Perp <span>— +20.263,71 USDT (ROI +50,18%)</span></figcaption></figure>
+<figure class="slide"><img src="img/provas/07-btc.jpg" srcset="img/provas/07-btc-640.webp 640w, img/provas/07-btc-1024.webp 1024w, img/provas/07-btc-1282.webp 1282w, img/provas/07-btc-1920.webp 1920w" sizes="(max-width: 640px) 92vw, 1116px" width="1282" height="664" alt="Prova de resultado BTCUSDT Perp: +21.768,83 USDT (ROI +43,20%) usando leitura SMC" loading="lazy" decoding="async"><figcaption>BTCUSDT Perp <span>— +21.768,83 USDT (ROI +43,20%)</span></figcaption></figure>
+<figure class="slide"><img src="img/provas/08-eth.jpg" srcset="img/provas/08-eth-640.webp 640w, img/provas/08-eth-1650.webp 1650w" sizes="(max-width: 640px) 92vw, 1116px" width="825" height="438" alt="Prova de resultado ETHUSDT Perp Short: +46.810,77 USDT (ROI +119,53%) usando leitura SMC" loading="lazy" decoding="async"><figcaption>ETHUSDT Perp Short <span>— +46.810,77 USDT (ROI +119,53%)</span></figcaption></figure>
+</div></div>
+<button class="car-btn car-prev" aria-label="Imagem anterior">‹</button>
+<button class="car-btn car-next" aria-label="Próxima imagem">›</button>
+<div class="car-dots"></div>
+<div class="car-count"></div>
+<div class="car-hint"><span class="pill">💰 Provas de resultados — <b>passe pro lado</b>, tem mais imagens <span class="arrow">→</span></span></div>
+</div><div class="cta-band"><h3>Experimente na sua rotina por uma semana</h3><p>Se não for para você, peça o reembolso dentro do prazo e devolvemos o valor integral. Resultado passado não garante resultado futuro.</p><a class="btn" data-cta="provas" href="https://pay.abacash.com/checkout/trading-smc-pro">Começar com garantia</a><div class="micro">R$ 197 no Pix · acesso vitalício · garantia de 7 dias · download imediato</div></div></div></section>
+
+<section><div class="wrap">
+<h2>Do pagamento à primeira leitura</h2>
+<div class="steps">
+<div class="step"><h3>Garanta pelo Pix</h3><p>R$ 197 uma única vez, sem assinatura, com atualizações incluídas.</p></div>
+<div class="step"><h3>Receba e faça o download</h3><p>Confirmado o Pix, você segue para a área de entrega e faz o download.</p></div>
+<div class="step"><h3>Adicione ao seu gráfico</h3><p>Siga o guia, cole no Editor Pine e adicione ao gráfico em poucos minutos, mesmo sem programar.</p></div>
+<div class="step"><h3>Decida enxergando o cenário inteiro</h3><p>Zonas, estrutura e MA Z-Score no seu gráfico, em todos os ativos e mercados, em todos os timeframes.</p></div>
+</div>
+<div class="two">
+<div class="card"><h3>O que acompanha sua compra</h3><ul class="check">
+<li>Arquivo do indicador para instalar no seu TradingView, liberado logo após a compra</li>
+<li>Sinais automáticos com entrada, SL e TP desenhados no gráfico</li>
+<li>Todos os módulos: zonas com delta, Blocos onde o institucional se posicionou, BOS/CHoCH, FVG, PDH/PDL, MA Z-Score e W-X-Y</li>
+<li>Guia de instalação passo a passo</li>
+<li>Ajustes prontos para começar para todos os ativos e mercados, em todos os timeframes</li>
+<li>Atualizações incluídas no acesso vitalício</li>
+<li>Suporte por e-mail: tradingparttern@gmail.com</li></ul></div>
+<div class="card"><h3>Faz sentido para o seu perfil?</h3><ul>
+<li><strong>É para você</strong> se opera ou estuda qualquer ativo ou mercado com SMC, em qualquer timeframe, e quer a leitura completa num gráfico só, sem traçar tudo na mão.</li>
+<li><strong>Não é para você</strong> se procura sinal garantido, lucro certo ou quer operar sem gestão de risco. Nenhum indicador faz isso — e quem promete, está mentindo.</li></ul></div>
+</div>
+</div></section>
+
+
+<section><div class="wrap">
+<h2>Smart Money em português, pensado para quem opera do Brasil</h2>
+<p class="lead">Se você procura um <strong>indicador SMC</strong> (Smart Money Concepts) para o <strong>TradingView</strong> que junte <strong>oferta e demanda</strong>, <strong>estrutura de mercado</strong> e <strong>MA Z-Score</strong> sem poluir o gráfico, o TRADING SMC PRO foi desenhado exatamente para isso. Em vez de empilhar cinco indicadores diferentes, você lê <strong>BOS e CHoCH</strong>, <strong>FVG (Fair Value Gap)</strong>, <strong>máxima e mínima do dia anterior (PDH/PDL)</strong>, <strong>MA Z-Score</strong> e <strong>delta</strong> das zonas numa tela só — a base da leitura institucional de <strong>liquidez</strong> aplicada ao <strong>day trade</strong> e ao <strong>scalping</strong> em <strong>todos os ativos e mercados</strong> — criptomoedas, ouro, ações, índices, forex e futuros — e em <strong>todos os timeframes</strong>.</p>
+<p class="lead">O pagamento é em reais, via <strong>Pix</strong>, com acesso vitalício e garantia de 7 dias, pensado para quem opera do Brasil nos tempos gráficos de 5 minutos, 15 minutos e 1 hora. A confluência entre os módulos — zona de demanda, varredura de liquidez, MA Z-Score no extremo e mudança de caráter — ajuda você a esperar o preço chegar onde faz sentido agir, em vez de perseguir candle.</p>
+</div></section>
+
+<section id="oferta"><div class="wrap">
+<div class="offer">
+<p class="micro" style="letter-spacing:.12em;text-transform:uppercase;color:#22c55e;font-weight:700">Decisão simples</p>
+<h2>Entre com mapa, não no impulso</h2>
+<p class="lead" style="margin:0 auto 18px">Uma entrada mal contextualizada pode custar mais que a ferramenta. Aqui você paga <strong>uma vez</strong>, sem renovação nem cobrança recorrente.</p>
+<div style="text-align:left;max-width:560px;margin:0 auto 20px;line-height:1.9">
+<div>✅ 7 módulos num gráfico só: zonas com delta, Blocos onde o institucional se posicionou, BOS/CHoCH, FVG, PDH/PDL, MA Z-Score e W-X-Y</div>
+<div>✅ Sinais automáticos com entrada, SL e TP desenhados na tela</div>
+<div>✅ Avisos quando algo importante acontece para não ficar preso no gráfico</div>
+<div>✅ Arquivo + configurações recomendadas + guia de instalação passo a passo</div>
+<div>✅ Todos os ativos e mercados, todos os timeframes, direto no seu TradingView</div>
+</div>
+<div class="bonus-grid" aria-label="Bônus inclusos no acesso">
+<div class="bonus"><span class="tag">Bônus incluso</span><h3>Material de apoio Smart Money</h3><p>Guia para compreender os conceitos antes de colocar capital em risco.</p></div>
+<div class="bonus"><span class="tag">Bônus incluso</span><h3>Ajustes prontos para começar</h3><p>Ajustes prontos para começar para diferentes ativos e períodos gráficos.</p></div>
+</div>
+<div class="value-stack" aria-label="Resumo do que está incluso"><div><span>Indicador completo + sinais automáticos</span><b>incluso</b></div><div><span>Material de apoio Smart Money</span><b>bônus</b></div><div><span>Ajustes prontos para começar 5m–1h</span><b>bônus</b></div><div><span>Atualizações do acesso vitalício</span><b>incluso</b></div><div><span>Mensalidade</span><b>R$ 0</b></div></div>
+<div class="price">R$ 197 <small>acesso vitalício · pagamento único no Pix</small></div>
+<p class="micro"><strong>Valor vigente: R$ 197.</strong> Sem urgência artificial ou escassez inventada.</p><p class="micro">Menos de R$ 0,54 por dia no primeiro ano — e depois disso, custo zero para sempre.</p>
+<a class="btn" data-cta="oferta" href="https://pay.abacash.com/checkout/trading-smc-pro">Garantir meu acesso agora</a>
+<div class="micro">⚡ Entrega imediata após o Pix: você cai direto na página de download.<br>🛡️ Risco zero por 7 dias: se não for para você, peça o reembolso dentro do prazo e devolvemos o valor integral. Quem assume o risco somos nós.</div><div class="guarantee"><div class="seal"><b>7</b><small>DIAS</small></div><p><strong>Sete dias para avaliar sem compromisso.</strong> Instale, use na sua rotina e, se não fizer sentido, solicite o reembolso integral dentro do prazo.</p></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Dúvidas antes de decidir</h2>
+<details><summary>Preciso pagar o TradingView para usar?</summary><p>Você precisa de uma conta no TradingView para instalar o indicador. O plano gratuito já permite usar indicadores personalizados; planos pagos liberam mais indicadores e alertas ao mesmo tempo.</p></details>
+<details><summary>O que é o MA Z-Score?</summary><p>É o oscilador na parte inferior do gráfico. Ele mede o quanto o preço está afastado da sua média: nos extremos, o preço está esticado e o risco de reversão à média cresce; no centro, está em equilíbrio. Ele funciona como contexto para as zonas e a estrutura — não como sinal isolado.</p></details>
+<details><summary>A caixa com entrada, stop e alvo aparece sozinha?</summary><p>Sim. Quando a confluência dos módulos acontece, o indicador desenha a caixa da operação com entrada, stop loss (SL) e take profit (TP), e marca TP ATINGIDO quando o alvo é alcançado. O sinal é uma leitura do gráfico, não garantia de lucro: a decisão de operar e a gestão de risco são sempre suas.</p></details>
+<details><summary>Sou obrigado a ativar todas as camadas?</summary><p>Não. Cada módulo pode ser ligado e desligado nas configurações. A recomendação é começar com zonas, Blocos onde o institucional se posicionou, estrutura e MA Z-Score, e adicionar FVG e PDH/PDL conforme você ganha intimidade com a leitura.</p></details>
+<details><summary>Serve para quais ativos e timeframes?</summary><p>Funciona em todos os ativos e mercados — cripto, ouro, ações, índices, forex e futuros — e em todos os timeframes, do scalping ao swing. As demonstrações desta página usam cripto e ouro como exemplo.</p></details>
+<details><summary>O indicador repinta?</summary><p>Como em qualquer indicador, leituras da vela ainda aberta podem mudar até ela fechar, e marcações de estrutura são confirmadas alguns candles depois do ponto. Zonas e estruturas de velas já fechadas permanecem como referência no gráfico.</p></details>
+<details><summary>Preciso saber programar?</summary><p>Não. Você baixa o arquivo do indicador e segue o guia de instalação passo a passo na página de entrega: abrir o Editor Pine, colar e adicionar ao gráfico.</p></details>
+<details><summary>Como recebo o acesso depois de comprar?</summary><p>Logo após o pagamento no Pix, você é redirecionado para a página de entrega, onde baixa o arquivo do indicador e vê o passo a passo de instalação.</p></details>
+<details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Pedindo o reembolso dentro do prazo, devolvemos o valor integral.</p></details>
+<details><summary>Tem mensalidade ou renovação depois?</summary><p>Não. O pagamento é único, de R$ 197 no Pix, com acesso vitalício ao indicador e às atualizações incluídas. Não há mensalidade para continuar usando.</p></details>
+<details><summary>Qual a diferença para ferramentas gratuitas?</summary><p>Porque aqui os módulos foram reunidos para trabalhar em confluência num gráfico só — zonas com delta, Blocos onde o institucional se posicionou, BOS/CHoCH, FVG, PDH/PDL, MA Z-Score, W-X-Y e sinais com entrada, SL e TP — com configurações recomendadas, guia de instalação e suporte por e-mail. E você testa com 7 dias de garantia.</p></details>
+<details><summary>Do pagamento à primeira leitura a garantia de 7 dias?</summary><p>Você compra, instala e avalia no seu gráfico. Se dentro de 7 dias entender que não é para você, peça o reembolso pelo e-mail de suporte dentro do prazo e devolvemos o valor integral.</p></details>
+<details><summary>A forma de pagamento é só Pix?</summary><p>Sim, o checkout é no Pix, em pagamento único. Logo após a confirmação, você é redirecionado para a página de entrega para baixar o arquivo.</p></details>
+</div><div class="cta-band final-cta"><h3>Teste primeiro, decida depois</h3><p>Acesso vitalício por R$ 197 no Pix, download após confirmação e uma semana de garantia. Sem promessa de lucro: contexto para decidir melhor.</p><a class="btn" data-cta="pos-faq" href="https://pay.abacash.com/checkout/trading-smc-pro">Quero testar com garantia</a><div class="micro">Acesso vitalício · Pix · suporte por e-mail</div></div></section>
+
+<section><div class="wrap">
+<div class="warn"><strong>Aviso de risco:</strong> este indicador é uma ferramenta de análise gráfica, não recomendação de investimento. Operar envolve risco de perda, inclusive do capital investido. Resultados e exemplos passados não garantem resultados futuros. Decida com gestão de risco e, se necessário, orientação profissional.</div>
+</div></section>
+
+</main>
+<a class="sticky-buy" data-cta="sticky-mobile" href="https://pay.abacash.com/checkout/trading-smc-pro" aria-label="Quero acesso ao TRADING SMC PRO por R$ 197 vitalício">Quero acesso — R$ 197 vitalício</a>
+<footer class="site-footer"><div class="wrap footer-inner">
+<div class="footer-brand"><img class="footer-logo" src="img/logo-radar-do-trader.jpg" alt="Logo Radar do Trader" width="420" height="210" loading="lazy" decoding="async"><p class="footer-tagline">TRADING <span>SMC PRO</span> · Smart Money Concepts no TradingView</p></div>
+<nav class="footer-links" aria-label="Links do ecossistema Radar do Trader">
+<a href="https://www.radardotrader.blog/" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm7.93 6H15.1a15.7 15.7 0 0 0-1.64-3.6A8.03 8.03 0 0 1 19.93 8ZM12 4.1c.78 1.02 1.48 2.36 1.98 3.9H10.02C10.52 6.46 11.22 5.12 12 4.1ZM4.07 8h4.83a17.4 17.4 0 0 0-.34 4H4.15A8.05 8.05 0 0 1 4.07 8Zm-.08 6h4.57c.07 1.4.3 2.72.72 3.93A8.04 8.04 0 0 1 3.99 14Zm8.01 5.9c-.78-1.02-1.48-2.36-1.98-3.9h3.96c-.5 1.54-1.2 2.88-1.98 3.9Zm2.53-5.9H9.47a15.3 15.3 0 0 1 0-4h5.06a15.3 15.3 0 0 1 0 4Zm1.19 3.93c.42-1.21.65-2.53.72-3.93h4.57a8.04 8.04 0 0 1-5.29 3.93Zm4.13-5.93h-4.41a17.4 17.4 0 0 0-.34-4h4.83a8.05 8.05 0 0 1-.08 4Z"/></svg><span>Blog</span></a>
+<a href="https://www.youtube.com/@radar.do.trader" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.51A3.02 3.02 0 0 0 .5 6.2 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.8 3.02 3.02 0 0 0 2.12 2.14c1.88.51 9.38.51 9.38.51s7.5 0 9.38-.51a3.02 3.02 0 0 0 2.12-2.14A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.8ZM9.6 15.6V8.4L15.83 12 9.6 15.6Z"/></svg><span>YouTube</span></a>
+<a href="https://www.facebook.com/radardotrader/" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.09 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.09 24 18.1 24 12.07Z"/></svg><span>Facebook</span></a>
+<a href="https://www.instagram.com/tradingpattern.com.br" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 3.25.15 4.73 1.69 4.88 4.88.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.18-1.63 4.73-4.88 4.88-1.27.06-1.64.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.73-1.7-4.88-4.88C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85C2.38 3.92 3.86 2.38 7.15 2.23 8.42 2.17 8.8 2.16 12 2.16ZM12 0C8.74 0 8.33.01 7.05.07 2.7.27.27 2.69.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.2 4.36 2.62 6.78 6.98 6.98C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c4.35-.2 6.78-2.62 6.98-6.98.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95C23.73 2.7 21.31.27 16.95.07 15.67.01 15.26 0 12 0Zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84Zm0 10.15A4 4 0 1 1 16 12a4 4 0 0 1-4 3.99Zm7.85-10.4a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0Z"/></svg><span>Instagram</span></a>
+<a href="https://br.pinterest.com/radardotrader/" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.08 3.16 9.42 7.63 11.17-.11-.95-.2-2.4.04-3.44l1.4-5.96s-.36-.72-.36-1.78c0-1.66.97-2.9 2.17-2.9 1.02 0 1.51.77 1.51 1.69 0 1.03-.66 2.57-1 4-.28 1.19.6 2.16 1.77 2.16 2.13 0 3.76-2.24 3.76-5.48 0-2.86-2.06-4.87-5-4.87a5.18 5.18 0 0 0-5.4 5.2c0 1.03.4 2.13.89 2.73.1.12.11.22.08.35l-.33 1.36c-.05.22-.18.26-.4.16-1.5-.7-2.43-2.88-2.43-4.65 0-3.78 2.75-7.26 7.93-7.26 4.16 0 7.4 2.97 7.4 6.93 0 4.14-2.61 7.47-6.23 7.47-1.22 0-2.36-.63-2.75-1.38l-.75 2.85c-.27 1.04-1 2.35-1.49 3.15.86.27 1.77.41 2.72.41 6.63 0 12-5.37 12-12S18.63 0 12 0Z"/></svg><span>Pinterest</span></a>
+</nav>
+<p class="footer-contact">Contato: <a href="mailto:tradingparttern@gmail.com">tradingparttern@gmail.com</a></p>
+<p class="footer-note">Ferramenta de análise gráfica, não recomendação de investimento. Operar envolve risco de perda; resultados passados não garantem resultados futuros.</p>
+</div></footer>
+
+<script>
+document.querySelectorAll('[data-carousel]').forEach(function(car){
+  var track=car.querySelector('.track'),slides=track.children,dots=car.querySelector('.car-dots'),count=car.querySelector('.car-count'),i=0,timer;
+  for(var k=0;k<slides.length;k++){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Ir para a imagem '+(k+1));(function(n){b.onclick=function(){go(n);restart()}})(k);dots.appendChild(b)}
+  function go(n){i=(n+slides.length)%slides.length;track.style.transform='translateX(-'+(i*100)+'%)';
+    for(var k=0;k<dots.children.length;k++)dots.children[k].className=k===i?'on':'';
+    count.textContent=(i+1)+' de '+slides.length}
+  function restart(){clearInterval(timer);timer=setInterval(function(){go(i+1)},5000)}
+  car.querySelector('.car-prev').onclick=function(){go(i-1);restart()};
+  car.querySelector('.car-next').onclick=function(){go(i+1);restart()};
+  var x0=null;
+  car.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+  car.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)go(i+(dx<0?1:-1));x0=null;restart()},{passive:true});
+  car.addEventListener('mouseenter',function(){clearInterval(timer)});
+  car.addEventListener('mouseleave',restart);
+  go(0);restart();
+});
+</script>
+<script>
+/* Trava anti-clone: a página só funciona no domínio oficial */
+(function(){var ok=['pro.radardotrader.blog','tradingpattern.github.io','localhost','127.0.0.1',''];
+if(ok.indexOf(location.hostname)===-1){document.documentElement.innerHTML='<body style="background:#07090c;color:#eef2f6;font-family:system-ui;text-align:center;padding:60px 20px"><h1>TRADING SMC PRO</h1><p>Esta é uma cópia não autorizada. Acesse o site oficial:</p><p><a style="color:#22c55e;font-weight:800" href="https://pro.radardotrader.blog">pro.radardotrader.blog</a></p><style>@media(max-width:760px){.sticky-buy{position:fixed;left:12px;right:12px;bottom:12px;z-index:999;background:#16a34a;color:#fff;text-align:center;padding:16px;border-radius:14px;font-weight:800;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.35)}body{padding-bottom:84px}}@media(min-width:761px){.sticky-buy{display:none}}
+/* VSL grande responsiva PC/celular, sem cortar */
+.vsl-hero{max-width:1240px;width:min(1240px,96vw);margin-left:auto;margin-right:auto}
+.vsl-hero video{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#02050c}
+@media(max-width:640px){.vsl-hero{width:100vw;max-width:100vw;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw)}.vsl-hero video{border-radius:0;border-left:0;border-right:0}.vsl-sound{border-radius:0}}
+</style>
+<a class="sticky-buy" href="https://pay.abacash.com/checkout/trading-smc-pro">Quero acesso — R$ 197 vitalício</a>
+</body>';}})();
+</script>
+</body>
+</html>
